@@ -1,0 +1,123 @@
+{
+  "title": "Home",
+  "sections": [
+    {
+      "id": "cover",
+      "type": "cover_hero",
+      "props": {
+        "heading": "",
+        "cta_label": "Shop the collection",
+        "cta_href": "/products",
+        "height": "tall",
+        "placement": "bottom_left",
+        "slides": []
+      }
+    },
+    {
+      "id": "quote",
+      "type": "single_quote",
+      "props": {
+        "quote": "",
+        "size": "large"
+      }
+    },
+    {
+      "id": "feature",
+      "type": "collection_feature",
+      "props": {
+        "collection": {
+          "from": "top",
+          "limit": 2
+        },
+        "link_label": "Explore the collection",
+        "layout": "left"
+      }
+    },
+    {
+      "id": "new",
+      "type": "large_product_grid",
+      "props": {
+        "heading": "New arrivals",
+        "link_label": "Shop all",
+        "link_href": "/products",
+        "products": {
+          "from": "all",
+          "sort": "newest",
+          "limit": 4
+        },
+        "columns": "2"
+      }
+    },
+    {
+      "id": "product",
+      "type": "featured_product",
+      "props": {
+        "eyebrow": "",
+        "layout": "left",
+        "tone": "muted"
+      }
+    },
+    {
+      "id": "look",
+      "type": "lookbook",
+      "props": {
+        "eyebrow": "The look",
+        "heading": "Shop the look",
+        "layout": "right",
+        "tone": "muted",
+        "spots": [
+          {
+            "x": "34",
+            "y": "30"
+          },
+          {
+            "x": "62",
+            "y": "52"
+          },
+          {
+            "x": "44",
+            "y": "78"
+          }
+        ]
+      }
+    },
+    {
+      "id": "story",
+      "type": "editorial_spread",
+      "props": {
+        "source": "items",
+        "items": [],
+        "start": "left"
+      }
+    },
+    {
+      "id": "press",
+      "type": "press_row",
+      "props": {
+        "eyebrow": "In the press",
+        "items": []
+      }
+    },
+    {
+      "id": "journal",
+      "type": "journal",
+      "props": {
+        "heading": "Journal",
+        "link_label": "All stories",
+        "link_href": "/blogs",
+        "posts": {
+          "from": "latest",
+          "limit": 3
+        },
+        "layout": "lead"
+      }
+    },
+    {
+      "id": "service",
+      "type": "service_row",
+      "props": {
+        "items": []
+      }
+    }
+  ]
+}

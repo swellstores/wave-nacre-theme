@@ -1,0 +1,35 @@
+{
+  "$format": 1,
+  "lookbook": {
+    "$label": "Lookbook",
+    "$notes": {
+      "mark": "A numbered mark on a lookbook photo (screen readers; {number} and {name} are filled in)"
+    },
+    "mark": "Item {number}: {name}"
+  },
+  "material_care": {
+    "$label": "Product details",
+    "$notes": {
+      "description": "Heading of the product description when it is folded into an accordion",
+      "details": "Heading of the product attributes accordion"
+    },
+    "description": "Description",
+    "details": "Details"
+  },
+  "slideshow": {
+    "$label": "Slideshow",
+    "$notes": {
+      "position": "A slide's name for screen readers ({number} and {total} are filled in)",
+      "next": "Button that shows the next slide (screen readers)"
+    },
+    "position": "Slide {number} of {total}",
+    "next": "Next slide"
+  },
+  "featured_product": {
+    "$label": "Featured product",
+    "$notes": {
+      "details": "Link to a featured product's own page (blank: none)"
+    },
+    "details": "View full details"
+  }
+}

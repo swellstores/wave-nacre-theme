@@ -1,0 +1,24 @@
+{
+  "title": "Blog",
+  "sections": [
+    {
+      "id": "intro",
+      "type": "blog_header",
+      "props": {
+        "blog": "current"
+      }
+    },
+    {
+      "id": "posts",
+      "type": "journal",
+      "props": {
+        "posts": {
+          "from": "blog",
+          "blog": "current",
+          "limit": 12
+        },
+        "layout": "lead"
+      }
+    }
+  ]
+}

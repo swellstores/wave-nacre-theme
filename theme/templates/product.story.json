@@ -1,0 +1,74 @@
+{
+  "title": "Product story",
+  "sections": [
+    {
+      "id": "product",
+      "type": "stacked_gallery",
+      "props": {
+        "product": "current",
+        "photo_shape": "portrait",
+        "description": "accordion",
+        "show_attributes": "show",
+        "notes": [],
+        "promises": []
+      }
+    },
+    {
+      "id": "story",
+      "type": "editorial_spread",
+      "props": {
+        "source": "items",
+        "items": [],
+        "start": "right"
+      }
+    },
+    {
+      "id": "quote",
+      "type": "single_quote",
+      "props": {
+        "quote": "",
+        "tone": "muted"
+      }
+    },
+    {
+      "id": "complete",
+      "type": "large_product_grid",
+      "props": {
+        "heading": "Complete the look",
+        "products": {
+          "from": "up_sells",
+          "limit": 6
+        },
+        "layout": "row",
+        "columns": "3",
+        "prices": "on_hover",
+        "show_count": "hide",
+        "show_sort": "hide",
+        "show_filters": "hide"
+      }
+    },
+    {
+      "id": "related",
+      "type": "large_product_grid",
+      "props": {
+        "heading": "You may also like",
+        "products": {
+          "from": "related",
+          "limit": 6
+        },
+        "layout": "row",
+        "columns": "3",
+        "show_count": "hide",
+        "show_sort": "hide",
+        "show_filters": "hide"
+      }
+    },
+    {
+      "id": "service",
+      "type": "service_row",
+      "props": {
+        "items": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Search",
+  "sections": [
+    {
+      "id": "results",
+      "type": "search_results",
+      "props": {
+        "popular": [],
+        "columns": "4",
+        "products": {
+          "from": "search",
+          "limit": 12
+        },
+        "show_sort": "show"
+      }
+    },
+    {
+      "id": "popular",
+      "type": "large_product_grid",
+      "props": {
+        "heading": "Most loved",
+        "link_label": "Shop all",
+        "link_href": "/products",
+        "products": {
+          "from": "all",
+          "sort": "best_selling",
+          "limit": 6
+        },
+        "columns": "3",
+        "show_count": "hide",
+        "show_sort": "hide",
+        "show_filters": "hide",
+        "layout": "row"
+      }
+    }
+  ]
+}

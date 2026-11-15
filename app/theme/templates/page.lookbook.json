@@ -1,0 +1,64 @@
+{
+  "title": "Lookbook page",
+  "sections": [
+    {
+      "id": "intro",
+      "type": "page_content",
+      "props": {
+        "page": "current",
+        "width": "narrow"
+      }
+    },
+    {
+      "id": "look",
+      "type": "lookbook",
+      "props": {
+        "layout": "left",
+        "spots": [
+          {
+            "x": "34",
+            "y": "30"
+          },
+          {
+            "x": "62",
+            "y": "52"
+          },
+          {
+            "x": "44",
+            "y": "78"
+          }
+        ]
+      }
+    },
+    {
+      "id": "look-2",
+      "type": "lookbook",
+      "props": {
+        "layout": "right",
+        "tone": "muted",
+        "spots": [
+          {
+            "x": "34",
+            "y": "30"
+          },
+          {
+            "x": "62",
+            "y": "52"
+          },
+          {
+            "x": "44",
+            "y": "78"
+          }
+        ]
+      }
+    },
+    {
+      "id": "spread",
+      "type": "editorial_spread",
+      "props": {
+        "source": "items",
+        "items": []
+      }
+    }
+  ]
+}

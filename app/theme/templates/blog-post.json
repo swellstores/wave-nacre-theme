@@ -1,0 +1,28 @@
+{
+  "title": "Blog post",
+  "sections": [
+    {
+      "id": "story",
+      "type": "article_body",
+      "props": {
+        "post": "current",
+        "drop_cap": "show",
+        "image_shape": "wide"
+      }
+    },
+    {
+      "id": "more",
+      "type": "journal",
+      "props": {
+        "heading": "More stories",
+        "posts": {
+          "from": "blog",
+          "blog": "current",
+          "limit": 3
+        },
+        "layout": "row",
+        "tone": "muted"
+      }
+    }
+  ]
+}

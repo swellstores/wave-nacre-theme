@@ -1,0 +1,56 @@
+{
+  "title": "Product",
+  "sections": [
+    {
+      "id": "product",
+      "type": "stacked_gallery",
+      "props": {
+        "product": "current",
+        "photo_shape": "portrait",
+        "description": "open",
+        "show_attributes": "show",
+        "notes": []
+      }
+    },
+    {
+      "id": "complete",
+      "type": "large_product_grid",
+      "props": {
+        "heading": "Complete the look",
+        "products": {
+          "from": "up_sells",
+          "limit": 6
+        },
+        "layout": "row",
+        "columns": "3",
+        "prices": "on_hover",
+        "show_count": "hide",
+        "show_sort": "hide",
+        "show_filters": "hide"
+      }
+    },
+    {
+      "id": "related",
+      "type": "large_product_grid",
+      "props": {
+        "heading": "You may also like",
+        "products": {
+          "from": "related",
+          "limit": 6
+        },
+        "columns": "3",
+        "show_count": "hide",
+        "show_sort": "hide",
+        "show_filters": "hide",
+        "layout": "row"
+      }
+    },
+    {
+      "id": "service",
+      "type": "service_row",
+      "props": {
+        "items": []
+      }
+    }
+  ]
+}

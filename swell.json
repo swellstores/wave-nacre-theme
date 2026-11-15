@@ -1,0 +1,41 @@
+{
+  "id": "nacre",
+  "name": "Nacre",
+  "type": "theme",
+  "version": "0.1.0",
+  "description": "An editorial theme for fashion, beauty and jewelry brands",
+  "full_description": "An editorial theme for fashion, beauty and jewelry: large photography, serif type, lookbooks and stories.",
+  "preview_src": "assets/preview.png",
+  "preview_mobile_src": "assets/preview-mobile.png",
+  "theme": {
+    "storefront": {
+      "app": "wave"
+    },
+    "listing": {
+      "industries": [
+        "fashion",
+        "beauty",
+        "jewelry"
+      ],
+      "styles": [
+        "editorial",
+        "refined"
+      ],
+      "features": [
+        "lookbook",
+        "shop_the_look",
+        "journal",
+        "video",
+        "size_guide",
+        "swatches",
+        "filters"
+      ],
+      "catalog_sizes": [
+        "few",
+        "some"
+      ],
+      "best_for": "Fashion, beauty and jewelry brands with strong photography and stories",
+      "demo_url": "https://liseron-demo--u59gcybc.swell.store/__demo"
+    }
+  }
+}

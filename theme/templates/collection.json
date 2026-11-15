@@ -1,0 +1,29 @@
+{
+  "title": "Collection",
+  "sections": [
+    {
+      "id": "intro",
+      "type": "collection_cover",
+      "props": {
+        "collection": "current",
+        "height": "medium",
+        "show_children": "show"
+      }
+    },
+    {
+      "id": "products",
+      "type": "large_product_grid",
+      "props": {
+        "products": {
+          "from": "collection",
+          "collection": "current",
+          "limit": 24
+        },
+        "columns": "2",
+        "show_count": "show",
+        "show_sort": "show",
+        "show_filters": "show"
+      }
+    }
+  ]
+}

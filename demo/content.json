@@ -1,0 +1,3495 @@
+{
+ "format": 1,
+ "theme": "theme-editorial",
+ "store": {
+  "name": "Liseron",
+  "tagline": "Clothes and jewelry made to be kept.",
+  "currency": "USD",
+  "locale": "en-US",
+  "email": "atelier@liseron.example",
+  "phone": "+1 (401) 555-0136",
+  "address": {
+   "address1": "88 Wickenden Street",
+   "city": "Providence",
+   "state": "RI",
+   "zip": "02903",
+   "country": "US"
+  },
+  "ship_to": [
+   "US",
+   "CA",
+   "GB"
+  ],
+  "shipping": {
+   "name": "Insured shipping",
+   "price": 12,
+   "free_over": 250
+  },
+  "voice": "Quiet, precise and warm, like a good editor. Short sentences; concrete materials, measurements and where each piece is made; what it will look like in ten years. No hype words, no exclamation marks, no \"must-have\". Headlines in sentence case. American spelling (jewelry, color) for a US store.",
+  "story": "Liseron began in 2016 in a brick workshop off Wickenden Street in Providence, a city that once made most of America's jewelry. Odile Harrow, a knitwear and tailoring designer, and Sanna Petrakis, a goldsmith (both invented for the demo), make a small wardrobe of clothes and jewelry meant to be worn for decades: cashmere from a family mill in Scotland, coats finished by a New York workroom, rings cast in recycled gold at the bench upstairs, freshwater pearls knotted by hand. Everything is made in small runs and repaired for life.",
+  "policies": {
+   "refund": "Return unworn clothing within 30 days of delivery for a full refund to your original payment method. Jewelry can be returned within 30 days if it is unworn and has not been resized or engraved; engraved and made-to-order pieces are final sale. Start a return from your account or email atelier@liseron.example, and we will send a prepaid label for US orders. Refunds are issued within five business days of the piece reaching us.",
+   "shipping": "Complimentary insured shipping on US orders over $250; otherwise $12. Canada and the United Kingdom from $25, duties included. Clothing ships within two business days and jewelry within three, or about four weeks for made-to-order sizes and chains. Every order is wrapped by hand in unbleached paper, with a cotton pouch for jewelry. A signature is required on orders over $1,000.",
+   "privacy": "We collect only what we need to make and deliver your order: your name, addresses, email, phone number and order history. Payments are handled by our payment provider; we never see or store full card numbers. We use essential cookies to keep your bag and account working and, only with your consent, analytics to improve the shop. We never sell your information. Email atelier@liseron.example to see, correct or delete what we hold about you.",
+   "terms": "These terms apply to purchases from Liseron, 88 Wickenden Street, Providence, RI 02903. Prices are in US dollars and include duties for Canada and the United Kingdom; sales tax is added at checkout where it applies. We describe materials and measurements as accurately as we can; pearls and hand-finished metal vary slightly from piece to piece, which is part of their character. Lifetime repairs cover workmanship, not loss or accidental damage. These terms are governed by the laws of the State of Rhode Island."
+  }
+ },
+ "art_direction": "Liseron, a quiet editorial luxury label for clothes and fine jewelry. Real photography, never illustration or 3D. PALETTE: warm bone and oyster whites, chalk, stone, oatmeal, camel, charcoal and ink, with deep oxblood as the one strong colour; warm recycled-gold and sterling-silver metal and the soft silver-rose lustre of pearls. PRODUCT SHOTS (portrait): garments on an invisible form, hanging, or laid flat and neatly squared on a seamless warm bone paper backdrop (close to #f4f0e8); jewelry as macro still life on undyed raw silk, linen, pale travertine or smooth grey beach stones; soft north-facing window light from the left, gentle natural shadow, true-to-life fabric texture (cashmere halo, wool twill, silk sheen) and true metal colour; the whole piece centred with clear space on every side, at least a tenth of the height empty above and below so a 4:5 crop keeps it whole. LIFESTYLE, LOOKBOOK, CATEGORY, BLOG AND BANNER SHOTS (wide): calm editorial fashion photography on the New England coast and in a sunlit brick-and-plaster atelier: grey shingle beaches, dune grass, weathered clapboard, plaster walls, linen curtains, wide-plank floors; overcast or late-afternoon light, muted film-like colour, fine grain, 50 mm or 85 mm lens; invented adult models of varied ethnicities aged 25 to 55, natural and unposed, never resembling any real person; jewelry worn shown close on hands, ears and collarbones with the face cropped out above the cheekbone; leave calm negative space on one side for words. ALWAYS AVOID: any text, letters, numbers, logos, monograms, brand marks, labels, tags, hallmarks or watermarks; celebrities or likenesses of real people; neon or saturated colours; glossy plastic shine; busy patterns; cluttered props; heavy retouching; distorted hands or jewelry.",
+ "attributes": [
+  {
+   "id": "material",
+   "name": "Material",
+   "type": "text",
+   "visible": true,
+   "filterable": false,
+   "values": []
+  },
+  {
+   "id": "fit",
+   "name": "Fit",
+   "type": "select",
+   "visible": true,
+   "filterable": true,
+   "values": [
+    "Close",
+    "True to size",
+    "Relaxed"
+   ]
+  },
+  {
+   "id": "metal",
+   "name": "Metal",
+   "type": "text",
+   "visible": true,
+   "filterable": false,
+   "values": []
+  },
+  {
+   "id": "stones",
+   "name": "Stones",
+   "type": "text",
+   "visible": true,
+   "filterable": false,
+   "values": []
+  },
+  {
+   "id": "made_in",
+   "name": "Made in",
+   "type": "text",
+   "visible": true,
+   "filterable": false,
+   "values": []
+  },
+  {
+   "id": "care",
+   "name": "Care",
+   "type": "textarea",
+   "visible": true,
+   "filterable": false,
+   "values": []
+  }
+ ],
+ "categories": [
+  {
+   "slug": "clothing",
+   "name": "Clothing",
+   "parent": null,
+   "description": "A small wardrobe in cashmere, wool, silk and cotton, made in short runs by family mills and workrooms we have known for years. Designed to be worn together, mended and kept.",
+   "image": {
+    "alt": "An oat ribbed cardigan and charcoal wide-leg trousers in a sunlit studio",
+    "prompt": "Quiet editorial fashion photograph: an invented woman in her thirties in an oat ribbed cardigan and charcoal wide-leg trousers sitting on a low plaster ledge in a sunlit studio with linen curtains, a long camel coat over a chair beside her, calm negative space on the right.",
+    "size": "1536x1024"
+   }
+  },
+  {
+   "slug": "knitwear",
+   "name": "Knitwear",
+   "parent": "clothing",
+   "image": null,
+   "description": "Cashmere and extra-fine merino, knitted by a family mill in the Scottish Borders and finished in Providence."
+  },
+  {
+   "slug": "dresses-skirts",
+   "name": "Dresses & skirts",
+   "parent": "clothing",
+   "image": null,
+   "description": "Bias-cut silk, wool crepe and pressed pleats, cut and sewn in New York."
+  },
+  {
+   "slug": "coats-tailoring",
+   "name": "Coats & tailoring",
+   "parent": "clothing",
+   "image": null,
+   "description": "Hand-finished coats and soft tailoring, made to be worn for twenty winters."
+  },
+  {
+   "slug": "shirts-tops",
+   "name": "Shirts & tops",
+   "parent": "clothing",
+   "image": null,
+   "description": "Poplin, charmeuse and heavy organic jersey: the layer under everything."
+  },
+  {
+   "slug": "trousers",
+   "name": "Trousers & jeans",
+   "parent": "clothing",
+   "image": null,
+   "description": "Wide wool trousers, a pressed midi skirt and rigid selvedge denim."
+  },
+  {
+   "slug": "jewelry",
+   "name": "Jewelry",
+   "parent": null,
+   "description": "Rings, earrings, necklaces and bracelets cast in recycled gold and sterling silver at our bench in Providence, with freshwater pearls and traceable stones. Every piece is repaired for life.",
+   "image": {
+    "alt": "A keshi pearl collar, pearl drops, a gold signet ring and stacking bands on raw silk",
+    "prompt": "Editorial jewellery still life: a keshi pearl collar, baroque pearl drop earrings, a gold oval signet ring and fine stacking bands arranged loosely on undyed raw silk and a pale travertine slab, soft directional window light, generous calm space on the left.",
+    "size": "1536x1024"
+   }
+  },
+  {
+   "slug": "rings",
+   "name": "Rings",
+   "parent": "jewelry",
+   "image": null,
+   "description": "Signets, stacking bands and a single pearl, in US sizes 5 to 9 and made to order beyond."
+  },
+  {
+   "slug": "earrings",
+   "name": "Earrings",
+   "parent": "jewelry",
+   "image": null,
+   "description": "Baroque pearls, everyday hoops and a cuff that needs no piercing."
+  },
+  {
+   "slug": "necklaces",
+   "name": "Necklaces",
+   "parent": "jewelry",
+   "image": null,
+   "description": "Hand-knotted pearls, mother-of-pearl and solid gold chain."
+  },
+  {
+   "slug": "bracelets",
+   "name": "Bracelets",
+   "parent": "jewelry",
+   "image": null,
+   "description": "A forged silver cuff and a fine line of white sapphires."
+  },
+  {
+   "slug": "bags-accessories",
+   "name": "Bags & accessories",
+   "parent": null,
+   "description": "Vegetable-tanned leather from a family workshop in Tuscany, woven cashmere and hand-rolled silk.",
+   "image": {
+    "alt": "An oxblood leather tote, an oatmeal cashmere scarf and a silk square on an oak bench",
+    "prompt": "Editorial still life: an oxblood leather tote, a folded oatmeal cashmere wrap scarf and a silk twill square on a pale oak bench against a warm plaster wall, late-afternoon window light casting long soft shadows, no logos.",
+    "size": "1536x1024"
+   }
+  },
+  {
+   "slug": "winter-edit",
+   "name": "The Winter Edit",
+   "parent": null,
+   "description": "Double-faced wool, cashmere and pearls for the grey months: the pieces we photographed on the coast this November, and the ones we wear with them.",
+   "image": {
+    "alt": "A camel wool coat and an oatmeal cashmere scarf among the dune grass in November",
+    "prompt": "Editorial fashion photograph on a windswept New England shingle beach in overcast November light: an invented woman in her forties in a long camel wool coat and oatmeal cashmere wrap scarf standing among dune grass, the sea pale grey behind her, figure in the right third, calm empty sky on the left.",
+    "size": "1536x1024"
+   }
+  }
+ ],
+ "products": [
+  {
+   "slug": "cashmere-crewneck",
+   "name": "Cashmere Crewneck",
+   "description_html": "<p>Our first and most-worn sweater: a relaxed crewneck in two-ply Mongolian cashmere, knitted on a 12-gauge frame so it is light enough for October and warm enough for January. The shoulders drop a little, the ribs are deep, and the neck is linked by hand so it lies flat under a coat.</p><p>It softens with every wash and will look better in ten years than it does today.</p><h3>Fit</h3><p>Relaxed through the body, with a slightly cropped length that sits at the high hip. Take your usual size, or size down for a closer fit. The model is 5'10\" and wears a small.</p>",
+   "price": 345,
+   "sale_price": null,
+   "categories": [
+    "clothing",
+    "knitwear",
+    "winter-edit"
+   ],
+   "tags": [
+    "bestseller"
+   ],
+   "attributes": {
+    "material": "100% Mongolian cashmere, two-ply, 12 gauge",
+    "fit": "Relaxed",
+    "made_in": "Knitted by a family mill in the Scottish Borders; finished in Providence",
+    "care": "Hand wash cold with a wool wash, or dry clean. Dry flat in shape, away from heat. Lift any pilling with a cashmere comb."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Bone",
+       "price": 0,
+       "color": "#ece5d8"
+      },
+      {
+       "name": "Oxblood",
+       "price": 0,
+       "color": "#5c2320"
+      },
+      {
+       "name": "Charcoal",
+       "price": 0,
+       "color": "#3a3937"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "XS",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "S",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "M",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "L",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "XL",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 36,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "wide-leg-wool-trousers",
+    "everyday-hoops",
+    "cashmere-wrap-scarf"
+   ],
+   "cross_sells": [
+    {
+     "product": "silk-twill-square",
+     "discount_percent": null
+    }
+   ],
+   "images": [
+    {
+     "prompt": "A relaxed bone-white cashmere crewneck sweater with deep ribbed cuffs and hem on an invisible form, three-quarter view, a soft halo of cashmere fibres catching the side light.",
+     "alt": "Cashmere crewneck in bone",
+     "size": "1024x1536"
+    },
+    {
+     "prompt": "The exact piece from the reference photo, unchanged in colour, material, cut and detail. An invented woman in her thirties with short dark hair wearing a relaxed bone cashmere crewneck loosely tucked into charcoal wide-leg wool trousers, standing by a tall window with linen curtains in a pale plaster room, calm and unposed, cropped at the knee.",
+     "alt": "Cashmere crewneck worn with wide-leg trousers",
+     "size": "1024x1536",
+     "edit_from": "product/cashmere-crewneck/1"
+    }
+   ],
+   "theme_template": null,
+   "variant_stock": [
+    {
+     "values": {
+      "Color": "Oxblood",
+      "Size": "XS"
+     },
+     "level": 0
+    },
+    {
+     "values": {
+      "Color": "Charcoal",
+      "Size": "XL"
+     },
+     "level": 0
+    }
+   ]
+  },
+  {
+   "slug": "ribbed-merino-cardigan",
+   "name": "Ribbed Merino Cardigan",
+   "description_html": "<p>A long cardigan in a deep two-by-two rib of extra-fine merino, with horn buttons and patch pockets big enough for a book. Worn open it falls straight; buttoned and belted with a scarf it becomes a soft jacket.</p><h3>Fit</h3><p>Straight and long, ending at the upper thigh. True to size; the model is 5'8\" and wears an extra small.</p>",
+   "price": 290,
+   "sale_price": 218,
+   "categories": [
+    "clothing",
+    "knitwear",
+    "winter-edit"
+   ],
+   "tags": [
+    "sale"
+   ],
+   "attributes": {
+    "material": "100% extra-fine merino wool, 7 gauge; natural horn buttons",
+    "fit": "True to size",
+    "made_in": "Knitted by a family mill in the Scottish Borders; finished in Providence",
+    "care": "Hand wash cold with a wool wash, or dry clean. Dry flat in shape, away from heat. Lift any pilling with a cashmere comb."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Oat",
+       "price": 0,
+       "color": "#d8cbb3"
+      },
+      {
+       "name": "Ink",
+       "price": 0,
+       "color": "#1f222a"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "XS",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "S",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "M",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "L",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "XL",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "organic-cotton-tee",
+    "straight-leg-selvedge-jeans"
+   ],
+   "cross_sells": [
+    {
+     "product": "cashmere-wrap-scarf",
+     "discount_percent": null
+    }
+   ],
+   "images": [
+    {
+     "prompt": "A long oat-coloured ribbed merino cardigan with horn buttons and deep patch pockets, laid flat and neatly squared, top-down view, the rib texture crisp in raking light.",
+     "alt": "Ribbed merino cardigan in oat",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "merino-rollneck",
+   "name": "Merino Rollneck",
+   "description_html": "<p>The fine-gauge rollneck we wear under everything: tailoring, slip dresses, the coat. Knitted fully fashioned in extra-fine merino, so the seams are flat and the neck keeps its roll after a whole winter of wear.</p><h3>Fit</h3><p>Close but not tight, with a long body you can tuck in. True to size.</p>",
+   "price": 210,
+   "sale_price": null,
+   "categories": [
+    "clothing",
+    "knitwear",
+    "winter-edit"
+   ],
+   "tags": [
+    "restocking"
+   ],
+   "attributes": {
+    "material": "100% extra-fine merino wool, 16 gauge",
+    "fit": "Close",
+    "made_in": "Knitted by a family mill in the Scottish Borders; finished in Providence",
+    "care": "Hand wash cold with a wool wash, or dry clean. Dry flat in shape, away from heat. Lift any pilling with a cashmere comb."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Ivory",
+       "price": 0,
+       "color": "#f2ecdf"
+      },
+      {
+       "name": "Black",
+       "price": 0,
+       "color": "#151515"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "XS",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "S",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "M",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "L",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "XL",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 0,
+    "status": "out_of_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "soft-shoulder-blazer",
+    "mother-of-pearl-pendant"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "A fine-gauge ivory merino rollneck sweater folded once over itself on a pale travertine surface, the rolled neck at the front, soft window light, quiet and minimal.",
+     "alt": "Merino rollneck in ivory",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "bias-silk-slip-dress",
+   "name": "Bias Silk Slip Dress",
+   "description_html": "<p>Cut on the bias from a heavy sand-washed silk, so it moves like water and skims rather than clings. Fine adjustable straps, a low back and a hem that falls just above the ankle. Wear it alone in summer and over the merino rollneck in winter.</p><h3>Fit</h3><p>Fluid and true to size. If you are between sizes, choose the larger. The model is 5'9\" and wears a small.</p>",
+   "price": 420,
+   "sale_price": null,
+   "categories": [
+    "clothing",
+    "dresses-skirts"
+   ],
+   "tags": [
+    "new"
+   ],
+   "attributes": {
+    "material": "100% sand-washed silk, 22 momme",
+    "fit": "True to size",
+    "made_in": "Cut and sewn in New York",
+    "care": "Dry clean, or hand wash cold with a silk wash and roll in a towel. Iron on the reverse at a low setting."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Ink",
+       "price": 0,
+       "color": "#1f222a"
+      },
+      {
+       "name": "Champagne",
+       "price": 0,
+       "color": "#e2d2b5"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "XS",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "S",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "M",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "L",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "XL",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "baroque-pearl-drops",
+    "pleated-evening-clutch",
+    "cashmere-wrap-scarf"
+   ],
+   "cross_sells": [
+    {
+     "product": "silk-twill-square",
+     "discount_percent": null
+    }
+   ],
+   "images": [
+    {
+     "prompt": "A champagne bias-cut silk slip dress with fine straps hanging from a slim wooden hanger against a pale plaster wall, the soft liquid sheen of the silk visible, gentle folds at the hem.",
+     "alt": "Bias silk slip dress in champagne",
+     "size": "1024x1536"
+    },
+    {
+     "prompt": "The exact piece from the reference photo, unchanged in colour, material, cut and detail. An invented woman in her late twenties with long braided hair walking barefoot on a grey shingle beach in an ink-blue bias silk slip dress, overcast light, dune grass behind her, the silk moving in the wind, seen from the side.",
+     "alt": "Bias silk slip dress worn on the beach",
+     "size": "1024x1536",
+     "edit_from": "product/bias-silk-slip-dress/1"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "wool-crepe-column-dress",
+   "name": "Wool Crepe Column Dress",
+   "description_html": "<p>A long-sleeved column in dense Italian wool crepe, with a high round neck, a concealed back zip and a single walking slit. It is the dress for dinners, openings and every winter occasion that asks a little more of you.</p><h3>Fit</h3><p>Straight and lightly fitted at the waist. True to size; the model is 5'10\" and wears a 2.</p>",
+   "price": 480,
+   "sale_price": null,
+   "categories": [
+    "clothing",
+    "dresses-skirts",
+    "winter-edit"
+   ],
+   "tags": [],
+   "attributes": {
+    "material": "100% virgin wool crepe; silk-cupro lining",
+    "fit": "True to size",
+    "made_in": "Cut and sewn in New York",
+    "care": "Dry clean only. Brush after wearing and hang on a shaped hanger. Steam out creases; never iron directly."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Oxblood",
+       "price": 0,
+       "color": "#5c2320"
+      },
+      {
+       "name": "Black",
+       "price": 0,
+       "color": "#151515"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "0",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "2",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "4",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "6",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "8",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "10",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "12",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "keshi-pearl-collar",
+    "pleated-evening-clutch"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "A long-sleeved oxblood wool crepe column dress with a high round neck on an invisible form, front view, the matte crepe texture visible, straight clean lines to the ankle.",
+     "alt": "Wool crepe column dress in oxblood",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "pleated-wool-midi-skirt",
+   "name": "Pleated Wool Midi Skirt",
+   "description_html": "<p>Knife pleats pressed into a fine wool twill, stitched down at the hip so the skirt sits flat and swings open as you walk. A wide waistband with a side zip, and pockets in both seams.</p><h3>Fit</h3><p>Sits at the natural waist and falls to mid-calf. True to size.</p>",
+   "price": 295,
+   "sale_price": null,
+   "categories": [
+    "clothing",
+    "dresses-skirts"
+   ],
+   "tags": [],
+   "attributes": {
+    "material": "100% wool twill, 260 g; cotton waistband lining",
+    "fit": "True to size",
+    "made_in": "Cut and sewn in New York",
+    "care": "Dry clean only. Brush after wearing and hang on a shaped hanger. Steam out creases; never iron directly."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Camel",
+       "price": 0,
+       "color": "#b88a5c"
+      },
+      {
+       "name": "Charcoal",
+       "price": 0,
+       "color": "#3a3937"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "0",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "2",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "4",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "6",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "8",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "10",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "12",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "cashmere-crewneck",
+    "hammered-cuff"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "A camel wool knife-pleated midi skirt hanging from a clip hanger against a warm bone backdrop, the crisp pleats fanning slightly at the hem, soft side light.",
+     "alt": "Pleated wool midi skirt in camel",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "double-faced-wool-coat",
+   "name": "Double-Faced Wool Coat",
+   "description_html": "<p>Two layers of wool and cashmere woven together and then separated by hand at every edge, so the coat needs no lining and weighs almost nothing for its warmth. A wide notched lapel, dropped shoulders, deep pockets and a self-tie belt you can leave off.</p><p>It takes our workroom two days to finish one. We expect it to be the coat you wear for twenty winters.</p><h3>Fit</h3><p>Generous and long, falling below the knee, with room for knitwear underneath. Take your usual size. The model is 5'10\" and wears a small.</p>",
+   "price": 980,
+   "sale_price": null,
+   "categories": [
+    "clothing",
+    "coats-tailoring",
+    "winter-edit"
+   ],
+   "tags": [
+    "bestseller"
+   ],
+   "attributes": {
+    "material": "80% wool, 20% cashmere, double-faced; corozo buttons",
+    "fit": "Relaxed",
+    "made_in": "Hand-finished in New York",
+    "care": "Dry clean only. Brush after wearing and hang on a shaped hanger. Steam out creases; never iron directly."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Camel",
+       "price": 0,
+       "color": "#b88a5c"
+      },
+      {
+       "name": "Ink",
+       "price": 0,
+       "color": "#1f222a"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "XS",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "S",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "M",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "L",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "XL",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "cashmere-crewneck",
+    "wide-leg-wool-trousers",
+    "cashmere-wrap-scarf"
+   ],
+   "cross_sells": [
+    {
+     "product": "cashmere-wrap-scarf",
+     "discount_percent": null
+    }
+   ],
+   "images": [
+    {
+     "prompt": "A long camel double-faced wool and cashmere coat with a wide notched lapel and self-tie belt on an invisible form, three-quarter view, the soft brushed surface of the cloth visible, clean hand-finished edges.",
+     "alt": "Double-faced wool coat in camel",
+     "size": "1024x1536"
+    },
+    {
+     "prompt": "The exact piece from the reference photo, unchanged in colour, material, cut and detail. An invented woman in her forties with grey-streaked hair pulled back, wearing a long camel wool coat with the collar turned up, walking along a windswept grey shingle beach in overcast light, hands in pockets, seen from a distance at three-quarter angle.",
+     "alt": "Double-faced wool coat worn on the coast",
+     "size": "1024x1536",
+     "edit_from": "product/double-faced-wool-coat/1"
+    }
+   ],
+   "theme_template": null,
+   "variant_stock": [
+    {
+     "values": {
+      "Color": "Camel",
+      "Size": "XS"
+     },
+     "level": 0
+    }
+   ]
+  },
+  {
+   "slug": "soft-shoulder-blazer",
+   "name": "Soft-Shoulder Blazer",
+   "description_html": "<p>A single-breasted blazer with an unstructured shoulder, half-canvassed so it moulds to you over time. Cut from a dry, springy wool hopsack that hardly creases, with a two-button front, flapped pockets and working cuffs.</p><h3>Fit</h3><p>Slightly relaxed, hip length. True to size; size up to wear over heavy knitwear.</p>",
+   "price": 640,
+   "sale_price": null,
+   "categories": [
+    "clothing",
+    "coats-tailoring"
+   ],
+   "tags": [
+    "new"
+   ],
+   "attributes": {
+    "material": "100% wool hopsack; cupro lining in the sleeves only",
+    "fit": "True to size",
+    "made_in": "Hand-finished in New York",
+    "care": "Dry clean only. Brush after wearing and hang on a shaped hanger. Steam out creases; never iron directly."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Stone",
+       "price": 0,
+       "color": "#cfc6b6"
+      },
+      {
+       "name": "Black",
+       "price": 0,
+       "color": "#151515"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "0",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "2",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "4",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "6",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "8",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "10",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "12",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "cotton-poplin-shirt",
+    "wide-leg-wool-trousers",
+    "oval-signet-ring"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "A stone-coloured single-breasted wool blazer with soft unstructured shoulders on an invisible form, front view, the open-weave hopsack texture visible, two buttons and flapped pockets.",
+     "alt": "Soft-shoulder blazer in stone",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "wide-leg-wool-trousers",
+   "name": "Wide-Leg Wool Trousers",
+   "description_html": "<p>High-waisted trousers with two deep front pleats and a wide, straight leg that breaks softly over the shoe. The same hopsack as our blazer, so the two make a suit, but we wear them most with knitwear.</p><h3>Fit</h3><p>High rise, relaxed through the hip and leg, full length (33\" inseam). True to size; hem them to your shoes.</p>",
+   "price": 360,
+   "sale_price": null,
+   "categories": [
+    "clothing",
+    "trousers",
+    "winter-edit"
+   ],
+   "tags": [],
+   "attributes": {
+    "material": "100% wool hopsack; cotton pocketing",
+    "fit": "Relaxed",
+    "made_in": "Cut and sewn in New York",
+    "care": "Dry clean only. Brush after wearing and hang on a shaped hanger. Steam out creases; never iron directly."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Charcoal",
+       "price": 0,
+       "color": "#3a3937"
+      },
+      {
+       "name": "Stone",
+       "price": 0,
+       "color": "#cfc6b6"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "0",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "2",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "4",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "6",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "8",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "10",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "12",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "cashmere-crewneck",
+    "soft-shoulder-blazer"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "Charcoal high-waisted wide-leg wool trousers with front pleats laid flat, top-down view, neatly squared on a warm bone backdrop, the pressed creases running the full length.",
+     "alt": "Wide-leg wool trousers in charcoal",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "cotton-poplin-shirt",
+   "name": "Cotton Poplin Shirt",
+   "description_html": "<p>A crisp, slightly oversized shirt in a fine two-ply Italian poplin, with a soft collar, a long curved hem and mother-of-pearl buttons. It looks right tucked into trousers, open over a slip dress, or under the blazer.</p><h3>Fit</h3><p>Relaxed, with dropped shoulders and long sleeves you can push up. Take your usual size.</p>",
+   "price": 230,
+   "sale_price": null,
+   "categories": [
+    "clothing",
+    "shirts-tops"
+   ],
+   "tags": [],
+   "attributes": {
+    "material": "100% cotton poplin, two-ply, 120s; mother-of-pearl buttons",
+    "fit": "Relaxed",
+    "made_in": "Cut and sewn in New York",
+    "care": "Machine wash cold on a gentle cycle and line dry. Iron while slightly damp."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "White",
+       "price": 0,
+       "color": "#f7f6f2"
+      },
+      {
+       "name": "Pale blue",
+       "price": 0,
+       "color": "#c9d6e3"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "XS",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "S",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "M",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "L",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "XL",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "wide-leg-wool-trousers",
+    "everyday-hoops"
+   ],
+   "cross_sells": [
+    {
+     "product": "organic-cotton-tee",
+     "discount_percent": null
+    }
+   ],
+   "images": [
+    {
+     "prompt": "A crisp white cotton poplin shirt with mother-of-pearl buttons folded once on a pale linen surface, collar and first buttons in sharp focus, soft morning light.",
+     "alt": "Cotton poplin shirt in white",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "silk-charmeuse-blouse",
+   "name": "Silk Charmeuse Blouse",
+   "description_html": "<p>A fluid blouse in silk charmeuse with a narrow band collar, covered buttons and a deep cuff. The satin face catches the light; the matte back keeps it from looking too formal.</p><h3>Fit</h3><p>Relaxed, hip length. True to size.</p>",
+   "price": 340,
+   "sale_price": null,
+   "categories": [
+    "clothing",
+    "shirts-tops"
+   ],
+   "tags": [],
+   "attributes": {
+    "material": "100% silk charmeuse, 19 momme",
+    "fit": "Relaxed",
+    "made_in": "Cut and sewn in New York",
+    "care": "Dry clean, or hand wash cold with a silk wash and roll in a towel. Iron on the reverse at a low setting."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Ivory",
+       "price": 0,
+       "color": "#f2ecdf"
+      },
+      {
+       "name": "Oxblood",
+       "price": 0,
+       "color": "#5c2320"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "XS",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "S",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "M",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "L",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "XL",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "pleated-wool-midi-skirt",
+    "baroque-pearl-drops"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "An oxblood silk charmeuse blouse with a narrow band collar on an invisible form, three-quarter view, the satin sheen rolling across the folds of the sleeves.",
+     "alt": "Silk charmeuse blouse in oxblood",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "organic-cotton-tee",
+   "name": "Organic Cotton Tee",
+   "description_html": "<p>A heavy, close-knit T-shirt in organic cotton jersey, with a narrow rib neck that holds its shape and a length that works tucked or out. We wear ours under everything.</p><h3>Fit</h3><p>Straight and true to size.</p>",
+   "price": 85,
+   "sale_price": null,
+   "categories": [
+    "clothing",
+    "shirts-tops"
+   ],
+   "tags": [
+    "bestseller"
+   ],
+   "attributes": {
+    "material": "100% organic cotton jersey, 220 g",
+    "fit": "True to size",
+    "made_in": "Knitted and sewn in Los Angeles",
+    "care": "Machine wash cold on a gentle cycle and line dry. Iron while slightly damp."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Bone",
+       "price": 0,
+       "color": "#ece5d8"
+      },
+      {
+       "name": "Ink",
+       "price": 0,
+       "color": "#1f222a"
+      },
+      {
+       "name": "Oxblood",
+       "price": 0,
+       "color": "#5c2320"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "XS",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "S",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "M",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "L",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "XL",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 80,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "straight-leg-selvedge-jeans",
+    "ribbed-merino-cardigan"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "Three heavy organic cotton T-shirts in bone, ink and oxblood folded and stacked neatly on a pale oak bench, close-knit jersey texture visible, soft daylight, no labels.",
+     "alt": "Organic cotton tees in bone, ink and oxblood",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "straight-leg-selvedge-jeans",
+   "name": "Straight-Leg Selvedge Jeans",
+   "description_html": "<p>A high-rise straight jean in rigid Japanese selvedge denim that moulds to you over a few weeks of wear. Clean finish, no distressing, a slightly cropped length that shows a sliver of ankle.</p><h3>Fit</h3><p>High rise, straight leg, 28\" inseam. Rigid denim: take your usual size, and expect them to give about half a size.</p>",
+   "price": 260,
+   "sale_price": null,
+   "categories": [
+    "clothing",
+    "trousers"
+   ],
+   "tags": [],
+   "attributes": {
+    "material": "100% cotton selvedge denim, 13.5 oz",
+    "fit": "True to size",
+    "made_in": "Sewn in Los Angeles from Japanese denim",
+    "care": "Wash rarely, inside out and cold, and line dry. They will fade slowly where you wear them."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Rinse",
+       "price": 0,
+       "color": "#2c3446"
+      },
+      {
+       "name": "Ecru",
+       "price": 0,
+       "color": "#e9e2d0"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "24",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "25",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "26",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "27",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "28",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "29",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "30",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "31",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "32",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "organic-cotton-tee",
+    "leather-day-tote"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "High-rise straight-leg jeans in dark rinse selvedge denim laid flat, top-down view, the clean selvedge edge visible at a turned-up hem, warm bone backdrop, no labels or patches.",
+     "alt": "Straight-leg selvedge jeans in rinse",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null,
+   "variant_stock": [
+    {
+     "values": {
+      "Color": "Ecru",
+      "Size": "24"
+     },
+     "level": 0
+    }
+   ]
+  },
+  {
+   "slug": "oval-signet-ring",
+   "name": "Oval Signet Ring",
+   "description_html": "<p>A softly domed oval signet, cast from recycled metal and finished by hand at our bench. Wear it plain, or have it engraved with up to three initials in our serif script; engraving takes an extra week.</p><h3>Sizing</h3><p>US sizes 5 to 9; other sizes are made to order in four weeks. Not sure of your size? Our size guide explains how to measure, and the first resize is free.</p>",
+   "price": 260,
+   "sale_price": null,
+   "categories": [
+    "jewelry",
+    "rings"
+   ],
+   "tags": [
+    "bestseller"
+   ],
+   "attributes": {
+    "metal": "Sterling silver or 14k recycled yellow gold",
+    "stones": "None",
+    "made_in": "Cast and finished at our bench in Providence",
+    "care": "Gold can be worn every day, in the shower too. Polish with the cloth in your box; we clean and re-polish for free."
+   },
+   "options": [
+    {
+     "name": "Metal",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Sterling silver",
+       "price": 0,
+       "color": "#c8c8c4"
+      },
+      {
+       "name": "14k yellow gold",
+       "price": 420,
+       "color": "#c9a24b"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "5",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "6",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "7",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "8",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "9",
+       "price": 0,
+       "color": null
+      }
+     ]
+    },
+    {
+     "name": "Engraving",
+     "variant": false,
+     "required": false,
+     "input_type": "text",
+     "values": [
+      {
+       "name": "Engraving (up to 3 initials)",
+       "price": 40,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "stacking-band-trio",
+    "everyday-hoops"
+   ],
+   "cross_sells": [
+    {
+     "product": "stacking-band-trio",
+     "discount_percent": null
+    }
+   ],
+   "images": [
+    {
+     "prompt": "A softly domed oval signet ring in warm 14k yellow gold resting on undyed raw silk, macro still life, the polished face reflecting soft window light, shallow depth of field.",
+     "alt": "Oval signet ring in yellow gold",
+     "size": "1024x1536"
+    },
+    {
+     "prompt": "The exact piece from the reference photo, unchanged in colour, material, cut and detail. Close-up of an invented adult hand with short natural nails wearing a gold oval signet ring on the little finger, resting on the cuff of a camel wool coat, soft overcast light, no face.",
+     "alt": "Oval signet ring worn on the little finger",
+     "size": "1024x1536",
+     "edit_from": "product/oval-signet-ring/1"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "pearl-solitaire-ring",
+   "name": "Pearl Solitaire Ring",
+   "description_html": "<p>A single seven-millimetre freshwater pearl, chosen by hand for its lustre, set high on a fine band of recycled 14k gold. Every pearl is a little different; yours will have its own gentle irregularities.</p><h3>Sizing</h3><p>US sizes 5 to 9. The band is fine (1.5 mm), so choose your exact size.</p>",
+   "price": 520,
+   "sale_price": null,
+   "categories": [
+    "jewelry",
+    "rings"
+   ],
+   "tags": [],
+   "attributes": {
+    "metal": "14k recycled yellow gold",
+    "stones": "Freshwater pearl, 7 mm, near-round",
+    "made_in": "Cast and finished at our bench in Providence",
+    "care": "Put pearls on last and take them off first. Keep them away from perfume and hairspray, wipe with a soft dry cloth, and store flat."
+   },
+   "options": [
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "5",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "6",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "7",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "8",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "9",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "baroque-pearl-drops",
+    "keshi-pearl-collar"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "A ring with a single lustrous near-round white freshwater pearl set high on a fine 14k yellow gold band, standing upright on pale travertine, macro view, soft directional light showing the pearl's orient.",
+     "alt": "Pearl solitaire ring",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null,
+   "variant_stock": [
+    {
+     "values": {
+      "Size": "9"
+     },
+     "level": 0
+    }
+   ]
+  },
+  {
+   "slug": "stacking-band-trio",
+   "name": "Stacking Band Trio",
+   "description_html": "<p>Three fine bands to wear together or apart: one polished, one hammered, one with a twisted edge. In all yellow gold, or one each of yellow, rose and white gold.</p><h3>Sizing</h3><p>US sizes 5 to 9; all three bands come in the size you choose. The bands are 1.2 mm wide.</p>",
+   "price": 390,
+   "sale_price": null,
+   "categories": [
+    "jewelry",
+    "rings"
+   ],
+   "tags": [
+    "new"
+   ],
+   "attributes": {
+    "metal": "14k recycled gold",
+    "stones": "None",
+    "made_in": "Cast and finished at our bench in Providence",
+    "care": "Gold can be worn every day, in the shower too. Polish with the cloth in your box; we clean and re-polish for free."
+   },
+   "options": [
+    {
+     "name": "Metal",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "14k yellow gold",
+       "price": 0,
+       "color": "#c9a24b"
+      },
+      {
+       "name": "Mixed golds",
+       "price": 30,
+       "color": "#d1a77a"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "5",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "6",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "7",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "8",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "9",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "oval-signet-ring"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "Three fine stacking rings, one polished, one hammered and one twisted, in yellow, rose and white gold, leaning against each other on undyed linen, macro still life, soft warm light.",
+     "alt": "Stacking band trio in mixed golds",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "baroque-pearl-drops",
+   "name": "Baroque Pearl Drops",
+   "description_html": "<p>Baroque freshwater pearls, each a different, wonderfully uneven shape, hanging from fine hooks of recycled 14k gold. We match them in pairs by eye, so they are siblings rather than twins.</p><h3>Sizing</h3><p>The pearls are about 12 to 15 mm long; the drop is 3 cm from the top of the hook.</p>",
+   "price": 360,
+   "sale_price": null,
+   "categories": [
+    "jewelry",
+    "earrings"
+   ],
+   "tags": [
+    "bestseller"
+   ],
+   "attributes": {
+    "metal": "14k recycled yellow gold",
+    "stones": "Baroque freshwater pearls, 12 to 15 mm",
+    "made_in": "Cast and finished at our bench in Providence",
+    "care": "Put pearls on last and take them off first. Keep them away from perfume and hairspray, wipe with a soft dry cloth, and store flat."
+   },
+   "options": [],
+   "stock": {
+    "tracking": true,
+    "level": 18,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "keshi-pearl-collar",
+    "pearl-solitaire-ring"
+   ],
+   "cross_sells": [
+    {
+     "product": "everyday-hoops",
+     "discount_percent": null
+    }
+   ],
+   "images": [
+    {
+     "prompt": "A pair of baroque freshwater pearl drop earrings on fine 14k gold hooks lying on pale raw silk, the irregular pearls glowing with soft pink and silver orient, macro still life.",
+     "alt": "Baroque pearl drop earrings",
+     "size": "1024x1536"
+    },
+    {
+     "prompt": "The exact piece from the reference photo, unchanged in colour, material, cut and detail. Close-up of an invented woman's ear and jaw with a baroque pearl drop earring, dark hair tucked behind the ear, soft overcast light, a camel wool collar at the edge of the frame, face not shown above the cheekbone.",
+     "alt": "Baroque pearl drop earring worn",
+     "size": "1024x1536",
+     "edit_from": "product/baroque-pearl-drops/1"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "everyday-hoops",
+   "name": "Everyday Hoops",
+   "description_html": "<p>Our simplest hoops: hollow, light enough to sleep in, with a hinged snap closure you can open with one hand. Small sits close to the lobe; medium swings a little.</p><h3>Sizing</h3><p>Small: 15 mm across, 2.5 mm thick. Medium: 22 mm across, 3 mm thick.</p>",
+   "price": 140,
+   "sale_price": null,
+   "categories": [
+    "jewelry",
+    "earrings"
+   ],
+   "tags": [],
+   "attributes": {
+    "metal": "Sterling silver or 14k recycled yellow gold",
+    "stones": "None",
+    "made_in": "Cast and finished at our bench in Providence",
+    "care": "Gold can be worn every day, in the shower too. Polish with the cloth in your box; we clean and re-polish for free."
+   },
+   "options": [
+    {
+     "name": "Metal",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Sterling silver",
+       "price": 0,
+       "color": "#c8c8c4"
+      },
+      {
+       "name": "14k yellow gold",
+       "price": 180,
+       "color": "#c9a24b"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Small",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "Medium",
+       "price": 40,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 60,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "oval-signet-ring"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "A pair of small polished hollow hoop earrings in 14k yellow gold on a pale travertine block, one standing and one lying flat, macro still life, clean soft light.",
+     "alt": "Everyday hoops in yellow gold",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "sculpted-ear-cuff",
+   "name": "Sculpted Ear Cuff",
+   "description_html": "<p>A softly sculpted cuff that hugs the middle of the ear, no piercing needed. Squeeze gently to fit; it stays put all day.</p><h3>Sizing</h3><p>One size, adjustable. Sold singly.</p>",
+   "price": 180,
+   "sale_price": 135,
+   "categories": [
+    "jewelry",
+    "earrings"
+   ],
+   "tags": [
+    "sale"
+   ],
+   "attributes": {
+    "metal": "Sterling silver or gold vermeil (thick 14k gold over silver)",
+    "stones": "None",
+    "made_in": "Cast and finished at our bench in Providence",
+    "care": "Silver darkens with time, which many people love. Polish with the cloth in your box, and store it in its pouch."
+   },
+   "options": [
+    {
+     "name": "Metal",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Sterling silver",
+       "price": 0,
+       "color": "#c8c8c4"
+      },
+      {
+       "name": "Gold vermeil",
+       "price": 0,
+       "color": "#c9a24b"
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "everyday-hoops"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "A single softly sculpted ear cuff in polished sterling silver resting on a smooth pale grey beach pebble, macro still life, soft overcast light.",
+     "alt": "Sculpted ear cuff in sterling silver",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "keshi-pearl-collar",
+   "name": "Keshi Pearl Collar",
+   "description_html": "<p>Our signature piece: a collar of small keshi pearls, the petal-shaped pearls that form without a bead nucleus and are almost entirely nacre. They are knotted by hand on silk between every pearl and finished with a recycled 14k gold clasp we cast ourselves.</p><p>No two collars are alike. Each takes a day to sort and a morning to knot, and each comes with a card naming who strung it.</p><h3>Sizing</h3><p>16\" sits at the base of the neck; 18\" falls just below the collarbone. The pearls are 4 to 6 mm.</p>",
+   "price": 890,
+   "sale_price": null,
+   "categories": [
+    "jewelry",
+    "necklaces",
+    "winter-edit"
+   ],
+   "tags": [
+    "signature"
+   ],
+   "attributes": {
+    "metal": "14k recycled yellow gold clasp; silk thread",
+    "stones": "Keshi freshwater pearls, 4 to 6 mm",
+    "made_in": "Knotted by hand in Providence",
+    "care": "Put pearls on last and take them off first. Keep them away from perfume and hairspray, wipe with a soft dry cloth, and store flat."
+   },
+   "options": [
+    {
+     "name": "Length",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "16\"",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "18\"",
+       "price": 60,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 6,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "baroque-pearl-drops",
+    "wool-crepe-column-dress",
+    "pearl-solitaire-ring"
+   ],
+   "cross_sells": [
+    {
+     "product": "baroque-pearl-drops",
+     "discount_percent": null
+    }
+   ],
+   "images": [
+    {
+     "prompt": "A hand-knotted collar of small petal-shaped white keshi pearls with a 14k gold clasp, laid in a loose curve on pale raw silk, macro still life, the pearls glowing with silver and rose orient.",
+     "alt": "Keshi pearl collar",
+     "size": "1024x1536"
+    },
+    {
+     "prompt": "The exact piece from the reference photo, unchanged in colour, material, cut and detail. Close-up of an invented woman's collarbone and neck wearing a short collar of white keshi pearls above the neckline of an oxblood wool dress, soft window light, no face above the chin.",
+     "alt": "Keshi pearl collar worn with the oxblood column dress",
+     "size": "1024x1536",
+     "edit_from": "product/keshi-pearl-collar/1"
+    }
+   ],
+   "theme_template": "story"
+  },
+  {
+   "slug": "mother-of-pearl-pendant",
+   "name": "Mother-of-Pearl Pendant",
+   "description_html": "<p>A small disc of mother-of-pearl, cut from the shell's iridescent inner layer, set in a fine bezel of recycled 14k gold on a delicate cable chain. It shifts from white to rose to silver as you move.</p><h3>Sizing</h3><p>The disc is 12 mm across; the chain is 18\" with a ring at 16\".</p>",
+   "price": 420,
+   "sale_price": null,
+   "categories": [
+    "jewelry",
+    "necklaces"
+   ],
+   "tags": [
+    "new"
+   ],
+   "attributes": {
+    "metal": "14k recycled yellow gold",
+    "stones": "Mother-of-pearl, 12 mm",
+    "made_in": "Cast and finished at our bench in Providence",
+    "care": "Put pearls on last and take them off first. Keep them away from perfume and hairspray, wipe with a soft dry cloth, and store flat."
+   },
+   "options": [],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "everyday-hoops",
+    "pearl-solitaire-ring"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "A small round iridescent mother-of-pearl disc pendant in a fine 14k gold bezel on a delicate cable chain, lying on undyed linen, macro still life, rainbow sheen on the shell catching soft light.",
+     "alt": "Mother-of-pearl pendant",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "herringbone-chain",
+   "name": "Herringbone Chain",
+   "description_html": "<p>A fluid herringbone chain in solid recycled 14k gold that lies flat on the skin like liquid metal. Each is woven to order and polished by hand, which takes about four weeks.</p><h3>Sizing</h3><p>4 mm wide. 16\" sits at the base of the neck; 18\" falls just below the collarbone.</p>",
+   "price": 1250,
+   "sale_price": null,
+   "categories": [
+    "jewelry",
+    "necklaces"
+   ],
+   "tags": [
+    "made-to-order"
+   ],
+   "attributes": {
+    "metal": "Solid 14k recycled yellow gold",
+    "stones": "None",
+    "made_in": "Woven to order, finished in Providence",
+    "care": "Gold can be worn every day, in the shower too. Polish with the cloth in your box; we clean and re-polish for free."
+   },
+   "options": [
+    {
+     "name": "Length",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "16\"",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "18\"",
+       "price": 150,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 0,
+    "status": "preorder"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "oval-signet-ring",
+    "everyday-hoops"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "A fluid flat herringbone chain necklace in polished 14k yellow gold coiled loosely on pale travertine, macro still life, the chain reflecting soft light like liquid metal.",
+     "alt": "Herringbone chain in yellow gold",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "hammered-cuff",
+   "name": "Hammered Cuff",
+   "description_html": "<p>A heavy open cuff in sterling silver, forged and hand-hammered so the surface catches light in small facets. Its weight is the point: you will know you are wearing it.</p><h3>Sizing</h3><p>S/M fits wrists up to 6.25\"; M/L up to 7\". It can be gently adjusted by hand.</p>",
+   "price": 460,
+   "sale_price": null,
+   "categories": [
+    "jewelry",
+    "bracelets",
+    "winter-edit"
+   ],
+   "tags": [],
+   "attributes": {
+    "metal": "Sterling silver, 6 mm thick",
+    "stones": "None",
+    "made_in": "Forged at our bench in Providence",
+    "care": "Silver darkens with time, which many people love. Polish with the cloth in your box, and store it in its pouch."
+   },
+   "options": [
+    {
+     "name": "Size",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "S/M",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "M/L",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "oval-signet-ring",
+    "cashmere-crewneck"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "A heavy open sterling silver cuff bracelet with a hand-hammered faceted surface standing on its edge on a smooth grey beach stone, macro still life, overcast light glinting on the facets.",
+     "alt": "Hammered sterling silver cuff",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "white-sapphire-line-bracelet",
+   "name": "White Sapphire Line Bracelet",
+   "description_html": "<p>A fine line of thirty-two white sapphires, each set by hand in recycled 14k gold, with a hidden box clasp and a safety catch. Quieter than diamonds and quietly brilliant.</p><h3>Sizing</h3><p>6.5\" fits most wrists; 7\" sits a little looser. Total sapphire weight about 2.1 carats.</p>",
+   "price": 1450,
+   "sale_price": null,
+   "categories": [
+    "jewelry",
+    "bracelets"
+   ],
+   "tags": [],
+   "attributes": {
+    "metal": "14k recycled yellow gold",
+    "stones": "Traceable white sapphires, 2.1 ct total",
+    "made_in": "Set by hand in Providence",
+    "care": "Gold can be worn every day, in the shower too. Polish with the cloth in your box; we clean and re-polish for free."
+   },
+   "options": [
+    {
+     "name": "Length",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "6.5\"",
+       "price": 0,
+       "color": null
+      },
+      {
+       "name": "7\"",
+       "price": 0,
+       "color": null
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 3,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "everyday-hoops",
+    "stacking-band-trio"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "A fine line bracelet of small white sapphires set in 14k yellow gold, draped in a soft curve over the edge of a pale travertine block, macro still life, gentle sparkle in soft light.",
+     "alt": "White sapphire line bracelet",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "leather-day-tote",
+   "name": "Leather Day Tote",
+   "description_html": "<p>A soft, structured tote in vegetable-tanned Italian calf, big enough for a laptop and a sweater, with a zip pocket inside and a suede-lined pocket for your phone. The leather darkens and softens into something entirely yours.</p><h3>Size</h3><p>36 cm wide, 30 cm high, 14 cm deep; 24 cm handle drop.</p>",
+   "price": 690,
+   "sale_price": null,
+   "categories": [
+    "bags-accessories"
+   ],
+   "tags": [],
+   "attributes": {
+    "material": "Vegetable-tanned calf leather; suede lining",
+    "made_in": "Made by a family workshop in Tuscany",
+    "care": "Wipe with a soft dry cloth. Feed with a neutral leather balm twice a year. Store stuffed, in its dust bag."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Oxblood",
+       "price": 0,
+       "color": "#5c2320"
+      },
+      {
+       "name": "Black",
+       "price": 0,
+       "color": "#151515"
+      },
+      {
+       "name": "Tan",
+       "price": 0,
+       "color": "#a8784d"
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "cashmere-wrap-scarf",
+    "double-faced-wool-coat"
+   ],
+   "cross_sells": [
+    {
+     "product": "silk-twill-square",
+     "discount_percent": null
+    }
+   ],
+   "images": [
+    {
+     "prompt": "A soft structured oxblood leather tote bag with two flat handles standing on a pale stone plinth against a warm bone backdrop, three-quarter view, smooth calf leather with a gentle sheen, no logos.",
+     "alt": "Leather day tote in oxblood",
+     "size": "1024x1536"
+    },
+    {
+     "prompt": "The exact piece from the reference photo, unchanged in colour, material, cut and detail. An invented woman in her fifties with silver hair in a low knot carrying an oxblood leather tote over her shoulder, wearing a camel coat, walking past weathered grey clapboard in late-afternoon light, seen from behind at three-quarter angle.",
+     "alt": "Leather day tote carried with the camel coat",
+     "size": "1024x1536",
+     "edit_from": "product/leather-day-tote/1"
+    }
+   ],
+   "theme_template": null,
+   "variant_stock": [
+    {
+     "values": {
+      "Color": "Tan"
+     },
+     "level": 0
+    }
+   ]
+  },
+  {
+   "slug": "pleated-evening-clutch",
+   "name": "Pleated Evening Clutch",
+   "description_html": "<p>A soft pleated clutch in silk satin over a slim leather frame, with a magnetic closure and a detachable fine chain if you want your hands free. It holds a phone, keys and a lipstick, and nothing more, which is the idea.</p><h3>Size</h3><p>26 cm wide, 14 cm high; 110 cm chain.</p>",
+   "price": 420,
+   "sale_price": 315,
+   "categories": [
+    "bags-accessories"
+   ],
+   "tags": [
+    "sale"
+   ],
+   "attributes": {
+    "material": "Silk satin over calf leather; brass chain",
+    "made_in": "Made by a family workshop in Tuscany",
+    "care": "Keep in its dust bag. Spot clean with a dry cloth only."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Black",
+       "price": 0,
+       "color": "#151515"
+      },
+      {
+       "name": "Champagne",
+       "price": 0,
+       "color": "#e2d2b5"
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "bias-silk-slip-dress",
+    "baroque-pearl-drops"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "A soft champagne silk satin pleated clutch bag lying on dark ink-blue velvet, three-quarter view, gentle sheen across the pleats, a fine chain coiled beside it, no logos.",
+     "alt": "Pleated evening clutch in champagne",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "cashmere-wrap-scarf",
+   "name": "Cashmere Wrap Scarf",
+   "description_html": "<p>A generous wrap in woven cashmere, light as air and big enough to wear as a shawl, with hand-twisted fringes. It is the one thing we always pack.</p><h3>Size</h3><p>200 by 70 cm, plus 6 cm fringes.</p>",
+   "price": 260,
+   "sale_price": null,
+   "categories": [
+    "bags-accessories",
+    "winter-edit"
+   ],
+   "tags": [
+    "bestseller"
+   ],
+   "attributes": {
+    "material": "100% woven cashmere",
+    "made_in": "Woven in the Scottish Borders",
+    "care": "Hand wash cold with a wool wash, or dry clean. Dry flat in shape, away from heat. Lift any pilling with a cashmere comb."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Oatmeal",
+       "price": 0,
+       "color": "#d9cdb8"
+      },
+      {
+       "name": "Oxblood",
+       "price": 0,
+       "color": "#5c2320"
+      },
+      {
+       "name": "Charcoal",
+       "price": 0,
+       "color": "#3a3937"
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 40,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "double-faced-wool-coat",
+    "cashmere-crewneck"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "A generous oatmeal woven cashmere wrap scarf with twisted fringes, loosely folded and draped over the back of a pale oak chair, soft window light showing the airy weave.",
+     "alt": "Cashmere wrap scarf in oatmeal",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  },
+  {
+   "slug": "silk-twill-square",
+   "name": "Silk Twill Square",
+   "description_html": "<p>A hand-rolled square of silk twill, printed with a quiet repeat of scattered pearls drawn by our studio. Tie it at the neck, on the handle of a tote, or in your hair.</p><h3>Size</h3><p>70 by 70 cm, with hand-rolled edges.</p>",
+   "price": 165,
+   "sale_price": null,
+   "categories": [
+    "bags-accessories"
+   ],
+   "tags": [],
+   "attributes": {
+    "material": "100% silk twill, 14 momme",
+    "made_in": "Printed and hand-rolled in Italy",
+    "care": "Dry clean, or hand wash cold and press on the reverse with a cool iron."
+   },
+   "options": [
+    {
+     "name": "Color",
+     "variant": true,
+     "required": true,
+     "input_type": "select",
+     "values": [
+      {
+       "name": "Bone",
+       "price": 0,
+       "color": "#ece5d8"
+      },
+      {
+       "name": "Ink",
+       "price": 0,
+       "color": "#1f222a"
+      }
+     ]
+    }
+   ],
+   "stock": {
+    "tracking": true,
+    "level": 24,
+    "status": "in_stock"
+   },
+   "subscription_plans": [],
+   "quantity": {
+    "min": 1,
+    "inc": 1
+   },
+   "tiers": [],
+   "bundle_items": [],
+   "up_sells": [
+    "leather-day-tote",
+    "cotton-poplin-shirt"
+   ],
+   "cross_sells": [],
+   "images": [
+    {
+     "prompt": "A silk twill square scarf with a delicate hand-drawn pattern of small scattered pearls on a bone ground with a fine oxblood border, folded into a loose triangle on pale linen, top-down view, no text or letters in the print.",
+     "alt": "Silk twill square in bone",
+     "size": "1024x1536"
+    }
+   ],
+   "theme_template": null
+  }
+ ],
+ "pages": [
+  {
+   "slug": "our-story",
+   "title": "Our story",
+   "template": "story",
+   "content_html": "<p>Liseron began in 2016 in a narrow brick workshop off Wickenden Street, in a city that once made most of America's jewelry. The benches were still bolted to the floor when we arrived, and the windows faced north, which is the light goldsmiths have always wanted.</p><p>Odile Harrow had spent fifteen years designing knitwear and tailoring for other people. Sanna Petrakis had trained as a goldsmith and was casting rings in a shared studio across the river. We met over a broken clasp, and found we wanted the same thing: a small wardrobe of clothes and jewelry that you could wear for decades, made by people we knew, in quantities that never needed a sale to clear.</p><h2>Made slowly, by people we know</h2><p>Our cashmere and merino are knitted by a family mill in the Scottish Borders that has been spinning since before either of us was born. Our coats, dresses and trousers are cut and finished by a workroom of eleven in New York's garment district. Our leather comes from a family workshop in Tuscany. We visit each of them every year, and we pay them before we pay ourselves.</p><blockquote>We would rather make one coat that lasts twenty winters than twenty that last one.</blockquote><h2>Gold that has been gold before</h2><p>Every ring, chain and clasp is cast from recycled gold and silver, refined from old jewelry and electronics, at the bench downstairs. Our pearls are freshwater, sorted by hand, and knotted on silk one at a time. If anything we make ever breaks, we will repair it, for as long as Liseron exists.</p><p>Come and see us. The workshop is upstairs from the shop, and if the door is open, someone will be happy to show you what we are making.</p>"
+  },
+  {
+   "slug": "lookbook",
+   "title": "Winter on the coast",
+   "template": "lookbook",
+   "content_html": "<p>We spent three grey days in November on the shore south of Providence with the Winter Edit: double-faced wool, cashmere and pearls, and the pieces we wear with them. Tap a number on a photograph to see what is in it.</p>"
+  },
+  {
+   "slug": "size-guide",
+   "title": "Size guide",
+   "template": null,
+   "content_html": "<p>Our clothes are cut to fit the way we describe on each piece: relaxed, true to size or close. Measure yourself in light clothing and compare with the body measurements below. If you are between sizes, the larger size is usually right for knitwear and coats; the smaller for silk.</p><h2>Clothing (XS to XL)</h2><ul><li>XS (US 0 to 2): bust 32\", waist 25\", hip 35\" (81, 64, 89 cm)</li><li>S (US 4 to 6): bust 34\", waist 27\", hip 37\" (86, 69, 94 cm)</li><li>M (US 8 to 10): bust 36\", waist 29\", hip 39\" (91, 74, 99 cm)</li><li>L (US 12): bust 38.5\", waist 31.5\", hip 41.5\" (98, 80, 105 cm)</li><li>XL (US 14): bust 41\", waist 34\", hip 44\" (104, 86, 112 cm)</li></ul><h2>Tailoring and dresses (US 0 to 12)</h2><ul><li>0: waist 24.5\", hip 34.5\"</li><li>2: waist 25.5\", hip 35.5\"</li><li>4: waist 26.5\", hip 36.5\"</li><li>6: waist 27.5\", hip 37.5\"</li><li>8: waist 28.5\", hip 38.5\"</li><li>10: waist 29.5\", hip 39.5\"</li><li>12: waist 31\", hip 41\"</li></ul><h2>Jeans (waist 24 to 32)</h2><p>Jeans are sized by waist in inches. Rigid selvedge gives about half a size with wear, so choose the size that feels snug at first.</p><h2>Rings (US 5 to 9)</h2><ul><li>5: inside diameter 15.7 mm, circumference 49.3 mm</li><li>6: 16.5 mm, 51.9 mm</li><li>7: 17.3 mm, 54.4 mm</li><li>8: 18.1 mm, 57.0 mm</li><li>9: 19.0 mm, 59.5 mm</li></ul><p>To measure, wrap a strip of paper around the base of your finger at the end of the day, mark where it meets, and measure the length in millimetres. Your first resize is free.</p><h2>Necklaces and bracelets</h2><ul><li>16\" sits at the base of the neck; 18\" falls just below the collarbone.</li><li>Bracelets: measure your wrist and add about half an inch for a comfortable fit.</li></ul><p>Still unsure? Email atelier@liseron.example with your usual sizes and we will help.</p>"
+  },
+  {
+   "slug": "care-and-repairs",
+   "title": "Care and repairs",
+   "template": null,
+   "content_html": "<p>Everything we make is meant to be worn hard and kept for years. A little care keeps it that way, and when something does need attention, we will look after it.</p><h2>Lifetime repairs on jewelry</h2><p>We repair any Liseron piece for as long as we exist: broken clasps, re-knotting pearls, re-polishing gold, resizing rings once for free and at cost after that. Send it to us with a note, or bring it to the workshop.</p><h2>Cashmere and wool</h2><ul><li>Wear it, then rest it for a day so the fibres recover.</li><li>Hand wash cold with a wool wash, or dry clean. Dry flat, never on a radiator.</li><li>Lift pilling with a cashmere comb; it slows after the first few wears.</li><li>Store folded, with cedar, in summer.</li></ul><h2>Silk</h2><ul><li>Dry clean, or hand wash cold with a silk wash and roll in a towel.</li><li>Iron on the reverse at a low setting.</li></ul><h2>Gold, silver and pearls</h2><ul><li>Solid gold can be worn every day, in the shower too.</li><li>Silver darkens with time; polish it with the cloth in your box.</li><li>Pearls go on last and come off first. Keep them away from perfume and store them flat.</li></ul><h2>Mending clothes</h2><p>Lost a button or caught a thread? Write to us. We keep spare buttons and yarn for every piece, and our New York workroom mends coats and tailoring at cost.</p>"
+  },
+  {
+   "slug": "visit",
+   "title": "Visit the atelier",
+   "template": null,
+   "content_html": "<p>Our shop and workshop share a brick building at 88 Wickenden Street in Providence, Rhode Island. The shop is on the ground floor; the bench where we cast and finish our jewelry is upstairs.</p><h2>Hours</h2><ul><li>Wednesday to Saturday, 11 am to 6 pm</li><li>Sunday, 12 to 5 pm</li><li>Monday and Tuesday by appointment</li></ul><h2>Appointments</h2><p>Book a quiet hour for engagement rings, engraving or a wardrobe fitting: call +1 (401) 555-0136 or email atelier@liseron.example. There is no charge, and no obligation to buy.</p><h2>Getting here</h2><p>We are a ten-minute walk from downtown, with street parking on Wickenden and Hope Street. The shop has step-free access; the workshop is up one flight of stairs.</p>"
+  }
+ ],
+ "blog": {
+  "slug": "journal",
+  "title": "Journal",
+  "posts": [
+   {
+    "slug": "the-winter-edit-on-the-coast",
+    "title": "The Winter Edit, on the coast",
+    "date": "2026-11-02",
+    "tags": [
+     "collections"
+    ],
+    "content_html": "<p>Every November we take the new winter pieces somewhere grey and windy and see whether they hold up. This year it was three days on the shingle beaches south of Providence, with a borrowed farmhouse kitchen for lunch and a car full of coats.</p><p>The double-faced coat was the hero, as we hoped it would be. With no lining and every edge finished by hand, it moves like a heavy shirt and still keeps out a wind straight off the Atlantic. Our photographer wore the camel one home.</p><h2>What we packed</h2><p>The cashmere crewneck in bone, the oxblood column dress for dinner, the wide wool trousers, a pile of wrap scarves, and a small box of pearls: the keshi collar, the baroque drops and a handful of signets.</p><blockquote>Good winter clothes should look better the worse the weather gets.</blockquote><p>You can see the whole story in our lookbook, and every piece is in the Winter Edit until the snow melts.</p>",
+    "image": {
+     "prompt": "Editorial behind-the-scenes photograph: a long camel coat, a cashmere wrap scarf and an oxblood dress hanging on a wooden rail in a whitewashed farmhouse room by a window overlooking grey dunes and sea, overcast light, a wicker chair and a pair of leather boots on the floorboards, no people.",
+     "size": "1536x1024"
+    }
+   },
+   {
+    "slug": "why-we-only-use-recycled-gold",
+    "title": "Why we only use recycled gold",
+    "date": "2026-10-14",
+    "tags": [
+     "jewelry",
+     "materials"
+    ],
+    "content_html": "<p>Gold does not wear out. Almost every ounce ever mined is still with us somewhere, in rings, coins, circuit boards and teeth, which is why we decided from our first day that we would never need to dig up any more of it.</p><p>All of our gold and silver comes from a refiner in New England that recovers it from old jewelry and electronics and certifies its origin. It is chemically identical to newly mined metal: the same colour, the same hardness, the same 14 karats.</p><h2>How a ring is made</h2><p>Sanna carves each new design in wax by hand. We cast it in recycled metal, then file, sand and polish it at the bench, which can take a full day for a signet. Stones are set by hand under magnification.</p><blockquote>The most beautiful thing about recycled gold is that it already has a past.</blockquote><p>If you have old gold you no longer wear, bring it to the workshop. We can melt it into something new for you, or credit its value towards a piece of ours.</p>",
+    "image": {
+     "prompt": "Close-up editorial photograph of a goldsmith's wooden bench by a north-facing window: worn files, a small torch, a ring mandrel and a half-polished gold signet ring in a leather bench skin, fine gold dust, soft cool daylight, an invented goldsmith's hands in the corner of the frame, no face.",
+     "size": "1536x1024"
+    }
+   },
+   {
+    "slug": "how-to-care-for-cashmere",
+    "title": "A short guide to caring for cashmere",
+    "date": "2026-09-30",
+    "tags": [
+     "care"
+    ],
+    "content_html": "<p>Good cashmere is not delicate. It is fragile only if you treat it like a T-shirt, and nearly indestructible if you treat it like hair, which is more or less what it is.</p><h2>Wash less, and gently</h2><p>Wear a sweater three or four times between washes, and air it overnight in between. When it needs a wash, use cool water and a little wool wash, squeeze rather than wring, and roll it in a towel.</p><h2>Dry it flat</h2><p>Lay it on a towel, pat it back into shape, and leave it away from heat. Never hang wet knitwear: the weight of the water will pull it out of shape.</p><h2>Pilling is normal</h2><p>Short fibres work their way to the surface in the first few weeks of wear. Lift them with a cashmere comb; once they are gone, the knit settles and pilling slows right down.</p><p>Store your knitwear folded, never on hangers, with a little cedar in summer. Look after it like this and it will outlast almost anything else you own.</p>",
+    "image": {
+     "prompt": "Overhead editorial still life on a pale linen-covered table: a folded bone cashmere sweater, a wooden cashmere comb, a ceramic bowl of water, a neatly rolled white towel and a sprig of cedar, soft morning window light, calm and minimal, no bottles or labels.",
+     "size": "1536x1024"
+    }
+   },
+   {
+    "slug": "in-praise-of-the-imperfect-pearl",
+    "title": "In praise of the imperfect pearl",
+    "date": "2026-09-08",
+    "tags": [
+     "pearls"
+    ],
+    "content_html": "<p>For most of the last century a pearl was judged by how perfectly round it was. We have always preferred the others: the baroques, the keshi and the near-rounds, each one shaped by its own accident.</p><p>A freshwater pearl grows when a mussel coats an irritant in layer after layer of nacre, the same iridescent material that lines its shell. Keshi pearls form without any bead at the centre, so they are almost entirely nacre, which is why they glow the way they do.</p><h2>How we choose them</h2><p>We buy pearls by the strand from a small farm we have worked with for years, then sort every one by hand on a linen board under north light, matching earrings in pairs by eye rather than by measurement.</p><blockquote>A perfect pearl looks like every other pearl. An imperfect one looks like yours.</blockquote><p>Our keshi collar, baroque drops and pearl solitaire are all made this way. Wear them often: pearls love the warmth of skin.</p>",
+    "image": {
+     "prompt": "Editorial macro photograph of loose freshwater pearls of many irregular shapes, baroque, keshi and near-round, being sorted into small groups on a pale linen board, an invented hand holding fine tweezers at the edge, soft north window light bringing out silver and rose orient.",
+     "size": "1536x1024"
+    }
+   }
+  ]
+ },
+ "menus": {
+  "main_menu": [
+   {
+    "name": "Clothing",
+    "type": "category",
+    "value": "clothing",
+    "items": [
+     {
+      "name": "Knitwear",
+      "type": "category",
+      "value": "knitwear",
+      "items": []
+     },
+     {
+      "name": "Dresses & skirts",
+      "type": "category",
+      "value": "dresses-skirts",
+      "items": []
+     },
+     {
+      "name": "Coats & tailoring",
+      "type": "category",
+      "value": "coats-tailoring",
+      "items": []
+     },
+     {
+      "name": "Shirts & tops",
+      "type": "category",
+      "value": "shirts-tops",
+      "items": []
+     },
+     {
+      "name": "Trousers & jeans",
+      "type": "category",
+      "value": "trousers",
+      "items": []
+     }
+    ]
+   },
+   {
+    "name": "Jewelry",
+    "type": "category",
+    "value": "jewelry",
+    "items": [
+     {
+      "name": "Rings",
+      "type": "category",
+      "value": "rings",
+      "items": []
+     },
+     {
+      "name": "Earrings",
+      "type": "category",
+      "value": "earrings",
+      "items": []
+     },
+     {
+      "name": "Necklaces",
+      "type": "category",
+      "value": "necklaces",
+      "items": []
+     },
+     {
+      "name": "Bracelets",
+      "type": "category",
+      "value": "bracelets",
+      "items": []
+     }
+    ]
+   },
+   {
+    "name": "Bags & accessories",
+    "type": "category",
+    "value": "bags-accessories",
+    "items": []
+   },
+   {
+    "name": "The Winter Edit",
+    "type": "category",
+    "value": "winter-edit",
+    "items": []
+   },
+   {
+    "name": "Lookbook",
+    "type": "page",
+    "value": "lookbook",
+    "items": []
+   },
+   {
+    "name": "Journal",
+    "type": "blog",
+    "value": "journal",
+    "items": []
+   }
+  ],
+  "footer_menu": [
+   {
+    "name": "Shop",
+    "type": "url",
+    "value": "/products",
+    "items": [
+     {
+      "name": "All pieces",
+      "type": "url",
+      "value": "/products",
+      "items": []
+     },
+     {
+      "name": "Clothing",
+      "type": "category",
+      "value": "clothing",
+      "items": []
+     },
+     {
+      "name": "Jewelry",
+      "type": "category",
+      "value": "jewelry",
+      "items": []
+     },
+     {
+      "name": "Bags & accessories",
+      "type": "category",
+      "value": "bags-accessories",
+      "items": []
+     }
+    ]
+   },
+   {
+    "name": "Help",
+    "type": "page",
+    "value": "size-guide",
+    "items": [
+     {
+      "name": "Size guide",
+      "type": "page",
+      "value": "size-guide",
+      "items": []
+     },
+     {
+      "name": "Care and repairs",
+      "type": "page",
+      "value": "care-and-repairs",
+      "items": []
+     },
+     {
+      "name": "Returns",
+      "type": "url",
+      "value": "/policies/refund",
+      "items": []
+     },
+     {
+      "name": "Search",
+      "type": "search",
+      "value": "",
+      "items": []
+     }
+    ]
+   },
+   {
+    "name": "Liseron",
+    "type": "page",
+    "value": "our-story",
+    "items": [
+     {
+      "name": "Our story",
+      "type": "page",
+      "value": "our-story",
+      "items": []
+     },
+     {
+      "name": "Visit the atelier",
+      "type": "page",
+      "value": "visit",
+      "items": []
+     },
+     {
+      "name": "Journal",
+      "type": "blog",
+      "value": "journal",
+      "items": []
+     }
+    ]
+   }
+  ]
+ },
+ "home_images": [
+  {
+   "key": "hero-1",
+   "size": "1536x1024",
+   "use": "home template, section \"cover\" (cover_hero): image (first slide)",
+   "alt": "A long camel wool coat over an oxblood dress, on a shingle beach at dusk",
+   "prompt": "Editorial fashion photograph on a windswept New England shingle beach at dusk in soft overcast light: an invented woman in her thirties in a long camel double-faced wool coat over an oxblood column dress, walking towards the camera along the waterline, sea and sky in pale greys, figure in the right half, calm open space on the left and lower left for words."
+  },
+  {
+   "key": "hero-2",
+   "size": "1536x1024",
+   "use": "home template, section \"cover\" (cover_hero): slides[0].image (second slide)",
+   "alt": "A keshi pearl collar and a baroque pearl drop earring, worn with bone cashmere",
+   "prompt": "Editorial jewellery photograph: close-up of an invented woman's neck, jaw and shoulder in profile wearing a short keshi pearl collar and a baroque pearl drop earring, a bone cashmere sweater slipping off one shoulder, warm late-afternoon window light against a pale plaster wall, subject on the right, soft negative space on the left, face not shown above the cheekbone."
+  },
+  {
+   "key": "look-1",
+   "size": "1536x1024",
+   "use": "home template, section \"look\" (lookbook): image; page.lookbook template, section \"look\": image; collection template, section \"products\": tile_image",
+   "alt": "A camel coat, bone cashmere crewneck, charcoal wide-leg trousers and a pearl collar",
+   "prompt": "Full-length editorial lookbook photograph in a whitewashed room with a tall window and a wide-plank floor: an invented woman in her thirties standing in the centre of the frame wearing a long camel wool coat open over a bone cashmere crewneck and charcoal wide-leg trousers, a short pearl collar at her neck, a leather tote on a bench beside her, soft overcast daylight, calm expression."
+  },
+  {
+   "key": "look-2",
+   "size": "1536x1024",
+   "use": "page.lookbook template, section \"look-2\" (lookbook): image",
+   "alt": "An ink-blue silk slip dress over a black rollneck, with an oatmeal cashmere scarf",
+   "prompt": "Full-length editorial lookbook photograph among dune grass on a grey November beach: an invented woman in her late twenties standing in the centre of the frame wearing an ink-blue silk slip dress over a black merino rollneck, an oatmeal cashmere wrap scarf around her shoulders, gold hoops, a pleated clutch in her hand, overcast light, muted colour, fine grain."
+  },
+  {
+   "key": "story-1",
+   "size": "1024x1024",
+   "use": "home template, section \"story\" (editorial_spread): items[0].image; also placed in the \"our-story\" page (see theme_settings_notes)",
+   "alt": "Our atelier off Wickenden Street",
+   "prompt": "Editorial interior photograph of a small brick-walled atelier with tall north-facing windows: a long worktable with folded cashmere, bolts of wool cloth, a dress form wearing an unfinished camel coat, soft cool daylight, no people, quiet and orderly."
+  },
+  {
+   "key": "story-2",
+   "size": "1024x1024",
+   "use": "home template, section \"story\" (editorial_spread): items[1].image; also placed in the \"our-story\" page (see theme_settings_notes)",
+   "alt": "Finishing a signet ring at the bench",
+   "prompt": "Close-up editorial photograph of an invented goldsmith's hands at a wooden bench filing a gold oval signet ring held in a ring clamp, fine gold dust on the leather bench skin, worn tools around, soft north window light, no face."
+  },
+  {
+   "key": "pearls",
+   "size": "1024x1024",
+   "use": "product.story template, section \"story\" (editorial_spread): items[0].image (the keshi pearl collar's page)",
+   "alt": "Knotting a strand of keshi pearls on silk thread",
+   "prompt": "Overhead editorial macro photograph of an invented pair of hands knotting a strand of small white keshi pearls on silk thread over a linen board, loose pearls in a shallow ceramic dish, soft north window light, calm and precise."
+  }
+ ],
+ "section_content": [
+  {
+   "groups": [
+    "header"
+   ],
+   "sections": {
+    "announcement": {
+     "text": "Complimentary insured shipping on US orders over $250",
+     "link_label": "Visit the atelier",
+     "link_href": "/pages/visit"
+    }
+   }
+  },
+  {
+   "groups": [
+    "footer"
+   ],
+   "sections": {
+    "footer": {
+     "tagline": "Clothes and jewelry made to be kept. Designed and finished in Providence, Rhode Island."
+    }
+   }
+  },
+  {
+   "templates": [
+    "home"
+   ],
+   "sections": {
+    "cover": {
+     "eyebrow": "The Winter Edit",
+     "heading": "Made for the grey months",
+     "text": "Double-faced wool, cashmere and pearls, photographed on the coast.",
+     "cta_label": "Shop the Winter Edit",
+     "cta_href": "/categories/winter-edit",
+     "link_label": "See the lookbook",
+     "link_href": "/pages/lookbook",
+     "image": {
+      "$image": "hero-1"
+     },
+     "placement": "bottom_left",
+     "shade": "medium",
+     "slides": [
+      {
+       "image": {
+        "$image": "hero-2"
+       },
+       "eyebrow": "Pearls",
+       "heading": "Every one a little different",
+       "text": "Keshi and baroque freshwater pearls, sorted and knotted by hand.",
+       "cta_label": "Shop pearls",
+       "cta_href": "/categories/necklaces"
+      }
+     ]
+    },
+    "quote": {
+     "quote": "We would rather make one coat that lasts twenty winters than twenty that last one.",
+     "source": "Odile Harrow and Sanna Petrakis",
+     "source_detail": "Founders, Providence"
+    },
+    "feature": {
+     "eyebrow": "Collection",
+     "collection": {
+      "from": "collections",
+      "collections": [
+       "winter-edit"
+      ]
+     },
+     "products": {
+      "from": "products",
+      "products": [
+       "double-faced-wool-coat",
+       "cashmere-crewneck",
+       "cashmere-wrap-scarf"
+      ]
+     },
+     "link_label": "Explore the Winter Edit"
+    },
+    "product": {
+     "eyebrow": "Our signature",
+     "product": "keshi-pearl-collar",
+     "layout": "left"
+    },
+    "look": {
+     "image": {
+      "$image": "look-1"
+     },
+     "text": "A camel coat, the cashmere crewneck and a short pearl collar, photographed in a farmhouse by the sea.",
+     "products": {
+      "from": "products",
+      "products": [
+       "keshi-pearl-collar",
+       "double-faced-wool-coat",
+       "cashmere-crewneck",
+       "wide-leg-wool-trousers",
+       "leather-day-tote"
+      ]
+     },
+     "spots": [
+      {
+       "x": "50",
+       "y": "24"
+      },
+      {
+       "x": "42",
+       "y": "46"
+      },
+      {
+       "x": "52",
+       "y": "36"
+      },
+      {
+       "x": "50",
+       "y": "72"
+      },
+      {
+       "x": "78",
+       "y": "64"
+      }
+     ]
+    },
+    "story": {
+     "eyebrow": "The atelier",
+     "heading": "Made slowly, by people we know",
+     "items": [
+      {
+       "image": {
+        "$image": "story-1"
+       },
+       "heading": "Upstairs from the shop",
+       "text": "Our coats and knitwear are designed in a brick workshop off Wickenden Street, in a city that once made most of America's jewelry.\n\nThey are knitted by a family mill in Scotland and finished by a workroom of eleven in New York.",
+       "link_label": "Our story",
+       "link_href": "/pages/our-story"
+      },
+      {
+       "image": {
+        "$image": "story-2"
+       },
+       "heading": "Gold that has been gold before",
+       "text": "Every ring, chain and clasp is cast from recycled gold and silver at our bench, and repaired for as long as we exist.",
+       "quote": "The most beautiful thing about recycled gold is that it already has a past.",
+       "link_label": "Care and repairs",
+       "link_href": "/pages/care-and-repairs"
+      }
+     ]
+    },
+    "press": {
+     "heading": "",
+     "items": [
+      {
+       "quote": "A coat you could leave to your daughter, and she would thank you for it.",
+       "source": "The Saltbox Review"
+      },
+      {
+       "quote": "The rare jewelry studio that makes pearls feel modern.",
+       "source": "Harbor & Hearth Quarterly"
+      },
+      {
+       "quote": "Quietly, the best cashmere crewneck we tried this year.",
+       "source": "Northeast Style Notes"
+      }
+     ]
+    },
+    "service": {
+     "items": [
+      {
+       "icon": "truck",
+       "title": "Complimentary shipping",
+       "text": "Insured, on US orders over $250"
+      },
+      {
+       "icon": "return",
+       "title": "Returns within 30 days",
+       "text": "Prepaid labels for US orders",
+       "href": "/policies/refund"
+      },
+      {
+       "icon": "sparkle",
+       "title": "Lifetime repairs",
+       "text": "On every piece of jewelry we make",
+       "href": "/pages/care-and-repairs"
+      },
+      {
+       "icon": "gift",
+       "title": "Wrapped by hand",
+       "text": "Unbleached paper and a cotton pouch"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "templates": [
+    "product"
+   ],
+   "sections": {
+    "product": {
+     "size_guide": "size-guide",
+     "promises": [
+      {
+       "text": "Complimentary shipping over $250"
+      },
+      {
+       "text": "Returns within 30 days"
+      },
+      {
+       "text": "Lifetime repairs on jewelry"
+      }
+     ],
+     "notes": [
+      {
+       "title": "Delivery and returns",
+       "body": "Clothing ships within two business days and jewelry within three, insured and wrapped by hand. Complimentary on US orders over $250; Canada and the UK from $25, duties included. Return unworn pieces within 30 days."
+      },
+      {
+       "title": "Repairs for life",
+       "body": "We repair every piece of Liseron jewelry for as long as we exist, and mend our coats and tailoring at cost."
+      }
+     ]
+    },
+    "service": {
+     "items": [
+      {
+       "icon": "truck",
+       "title": "Complimentary shipping",
+       "text": "Insured, on US orders over $250"
+      },
+      {
+       "icon": "return",
+       "title": "Returns within 30 days",
+       "text": "Prepaid labels for US orders",
+       "href": "/policies/refund"
+      },
+      {
+       "icon": "sparkle",
+       "title": "Lifetime repairs",
+       "text": "On every piece of jewelry we make",
+       "href": "/pages/care-and-repairs"
+      },
+      {
+       "icon": "gift",
+       "title": "Wrapped by hand",
+       "text": "Unbleached paper and a cotton pouch"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "templates": [
+    "product.story"
+   ],
+   "sections": {
+    "product": {
+     "size_guide": "size-guide",
+     "promises": [
+      {
+       "text": "Complimentary shipping over $250"
+      },
+      {
+       "text": "Returns within 30 days"
+      },
+      {
+       "text": "Lifetime repairs on jewelry"
+      }
+     ],
+     "notes": [
+      {
+       "title": "Delivery and returns",
+       "body": "Clothing ships within two business days and jewelry within three, insured and wrapped by hand. Complimentary on US orders over $250; Canada and the UK from $25, duties included. Return unworn pieces within 30 days."
+      },
+      {
+       "title": "Repairs for life",
+       "body": "We repair every piece of Liseron jewelry for as long as we exist, and mend our coats and tailoring at cost."
+      }
+     ],
+     "description": "accordion"
+    },
+    "story": {
+     "eyebrow": "How it is made",
+     "items": [
+      {
+       "image": {
+        "$image": "pearls"
+       },
+       "heading": "Sorted by hand, one by one",
+       "text": "Keshi pearls form without a bead at the centre, so they are almost entirely nacre. We sort every strand on a linen board under north light and set aside the ones with the deepest glow."
+      },
+      {
+       "image": {
+        "$image": "product/keshi-pearl-collar/2"
+       },
+       "heading": "Knotted on silk",
+       "text": "Each pearl is knotted on silk so that if the strand ever breaks, you lose only one. It takes a morning to knot a collar, and the clasp is cast at our bench from recycled 14k gold.",
+       "quote": "A perfect pearl looks like every other pearl. An imperfect one looks like yours."
+      }
+     ]
+    },
+    "quote": {
+     "quote": "No two collars are alike. Each comes with a card naming who strung it.",
+     "source": "Sanna Petrakis",
+     "source_detail": "Goldsmith and co-founder"
+    },
+    "service": {
+     "items": [
+      {
+       "icon": "truck",
+       "title": "Complimentary shipping",
+       "text": "Insured, on US orders over $250"
+      },
+      {
+       "icon": "return",
+       "title": "Returns within 30 days",
+       "text": "Prepaid labels for US orders",
+       "href": "/policies/refund"
+      },
+      {
+       "icon": "sparkle",
+       "title": "Lifetime repairs",
+       "text": "On every piece of jewelry we make",
+       "href": "/pages/care-and-repairs"
+      },
+      {
+       "icon": "gift",
+       "title": "Wrapped by hand",
+       "text": "Unbleached paper and a cotton pouch"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "templates": [
+    "collection"
+   ],
+   "sections": {
+    "products": {
+     "tile_image": {
+      "$image": "look-1"
+     },
+     "tile_eyebrow": "The lookbook",
+     "tile_heading": "Winter on the coast",
+     "tile_link_label": "See the lookbook",
+     "tile_href": "/pages/lookbook",
+     "tile_position": "3"
+    }
+   }
+  },
+  {
+   "templates": [
+    "page.story"
+   ],
+   "sections": {
+    "quote": {
+     "quote": "We would rather make one coat that lasts twenty winters than twenty that last one.",
+     "source": "Odile Harrow and Sanna Petrakis",
+     "source_detail": "Founders"
+    }
+   }
+  },
+  {
+   "templates": [
+    "page.lookbook"
+   ],
+   "sections": {
+    "look": {
+     "eyebrow": "Look one",
+     "heading": "The farmhouse",
+     "image": {
+      "$image": "look-1"
+     },
+     "products": {
+      "from": "products",
+      "products": [
+       "keshi-pearl-collar",
+       "double-faced-wool-coat",
+       "cashmere-crewneck",
+       "wide-leg-wool-trousers",
+       "leather-day-tote"
+      ]
+     },
+     "spots": [
+      {
+       "x": "50",
+       "y": "24"
+      },
+      {
+       "x": "42",
+       "y": "46"
+      },
+      {
+       "x": "52",
+       "y": "36"
+      },
+      {
+       "x": "50",
+       "y": "72"
+      },
+      {
+       "x": "78",
+       "y": "64"
+      }
+     ]
+    },
+    "look-2": {
+     "eyebrow": "Look two",
+     "heading": "The dunes",
+     "image": {
+      "$image": "look-2"
+     },
+     "products": {
+      "from": "products",
+      "products": [
+       "bias-silk-slip-dress",
+       "merino-rollneck",
+       "cashmere-wrap-scarf",
+       "everyday-hoops",
+       "pleated-evening-clutch"
+      ]
+     },
+     "spots": [
+      {
+       "x": "50",
+       "y": "58"
+      },
+      {
+       "x": "48",
+       "y": "30"
+      },
+      {
+       "x": "56",
+       "y": "38"
+      },
+      {
+       "x": "46",
+       "y": "22"
+      },
+      {
+       "x": "60",
+       "y": "62"
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "theme_settings_notes": "After import (section_content holds the exact props by template and section id):\n- Merge section_content.groups and section_content.templates into the theme's groups and templates, then republish.\n- Lookbook marks: the spots are starting points. After generating look-1 and look-2, open each photo and move each mark onto its product (first mark = first product), as % across and down. Do the same for the home \"look\" section (same photo as page.lookbook \"look\").\n- Products with theme_template \"story\" (only keshi-pearl-collar) use the theme's product.story.json; every other product uses product.json.\n- Make keshi-pearl-collar and double-faced-wool-coat the first two products in Swell's featured order, and set the newest dates so \"new\" pieces (tags) lead the home \"New arrivals\" grid: bias-silk-slip-dress, soft-shoulder-blazer, stacking-band-trio, mother-of-pearl-pendant.\n- Category order (top level): clothing, jewelry, bags-accessories, winter-edit. Children as listed.\n- The \"our-story\" page (template \"story\"): insert home_images \"story-1\" as an <img> after the second paragraph and \"story-2\" after the blockquote, each with alt text from its use (\"Our atelier off Wickenden Street\", \"Finishing a signet ring at the bench\"). The theme turns each photo and the words after it into a spread.\n- Blog: one blog, slug \"journal\", title \"Journal\"; the menus link to it.\n- Content pages: set storefront_ids on every page; templates are named in pages[].template.\n- Shipping: store.shipping is the one rate the importer sets (Insured shipping, $12, free over $250). The policy also names Canada and the UK from $25, duties included: add that as a second rate by hand if the importer cannot. The signature over $1,000 is policy text only.\n- Press quotes in home \"press\" are invented for the demo; the publication names are fictional.\n- variant_stock (as theme-street): level 0 for those value combinations, so sold-out sizes and colours show struck through.\n- Theme settings: none needed (Nacre's own palette and fonts). Store text: none."
+}
