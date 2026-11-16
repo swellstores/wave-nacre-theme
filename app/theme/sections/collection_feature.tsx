@@ -18,9 +18,9 @@ export const schema = {
     { id: 'link_label', type: 'text', label: 'Link label', default: 'Explore the collection' },
     { id: 'layout', type: 'select', label: 'Photo side', options: ['left', 'right'], default: 'left' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -43,7 +43,7 @@ export default function CollectionFeature(p: Props) {
   const paragraphs = String(p.text ?? '').split(/\n\s*\n/).map((x) => x.trim()).filter((x) => x !== '');
   const right = p.layout === 'right';
   const level = name ? 3 : 2;
-  // without a photo or products, the words alone are centred (a lone heading on the left would leave half the page empty)
+  // without a photo or products, the words alone are centered (a lone heading on the left would leave half the page empty)
   const alone = !photo && !items.length;
   const ts = p.site?.theme_settings ?? {};
   const words = (

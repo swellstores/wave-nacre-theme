@@ -6,7 +6,7 @@ import { ActiveFilters, Container, Eyebrow, FilterForm, Heading, Icon, Image, Pa
 // list's count and sort on a hairline bar, its filters behind a Filter disclosure under it (closed even while filters
 // are chosen, so a filtered page opens at its products; their removal links show under it), and its pages: plain forms and links that work without scripts, opening at the
 // list (its id, from useId, which the platform prefixes with the section's id). Another list shows nothing without
-// products. The cards follow the theme's own settings (second photo, colour dots, labels: site.theme_settings).
+// products. The cards follow the theme's own settings (second photo, color dots, labels: site.theme_settings).
 export const schema = {
   label: 'Large product grid',
   fields: [
@@ -28,9 +28,9 @@ export const schema = {
     { id: 'tile_href', type: 'url', label: 'Editorial tile: link' },
     { id: 'tile_position', type: 'select', label: 'Editorial tile: place in the grid', options: ['3', '2', '4', '6'], default: '3' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

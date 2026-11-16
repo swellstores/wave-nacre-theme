@@ -3,7 +3,7 @@ import type { CollectionData, SiteInfo, Translate } from 'ui-kit';
 import { Button, Container, Eyebrow, Heading, Image, sectionColours } from 'ui-kit';
 
 // A full-bleed cover: the merchant's photo or a video on the store's file host, the words over it on a shade, placed
-// bottom left, centred or bottom centre. The heading is the store's name until the merchant writes one; the photo is
+// bottom left, centered or bottom center. The heading is the store's name until the merchant writes one; the photo is
 // the store's first top category's until the merchant picks one, so a new store opens on its own photography. With
 // no photo at all the words sit on a shorter muted band (no shade).
 // More slides: each another photo with its own words, side by side in a row the shopper swipes (phone) or scrolls
@@ -38,8 +38,8 @@ export const schema = {
     { id: 'height', type: 'select', label: 'Height', options: ['tall', 'screen', 'medium'], default: 'tall' },
     { id: 'placement', type: 'select', label: 'Words', options: ['bottom_left', 'bottom_center', 'center'], default: 'bottom_left' },
     { id: 'shade', type: 'select', label: 'Shade over the photo', options: ['medium', 'light', 'strong', 'none'], default: 'medium' },
-    { id: 'text_colour', type: 'color', label: 'Text colour over the photo' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'text_colour', type: 'color', label: 'Text color over the photo' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -105,7 +105,7 @@ function Slide(s: SlideProps) {
       <div style={{ position: 'relative', display: 'flex', alignItems: placement === 'center' ? 'center' : 'flex-end', padding: 'var(--uk-section-md) 0 clamp(40px, 7vw, 96px)', pointerEvents: video && !autoplay ? 'none' : undefined, ...sectionColours(media ? { text_colour: text_colour || '#fbf7f2', accent_colour } : { accent_colour }) }}>
         <Container align={centred ? 'center' : 'left'}>
           <div className="ed-words" style={{ maxWidth: centred ? 820 : 680, margin: centred ? '0 auto' : undefined, pointerEvents: 'auto' }}>
-            {/* over a photo the eyebrow takes the light text colour (the theme's accent rarely reads on a photo), unless the
+            {/* over a photo the eyebrow takes the light text color (the theme's accent rarely reads on a photo), unless the
                 merchant set an accent */}
             {words.eyebrow ? (media && !accent_colour ? <p className="uk-eyebrow" style={{ color: 'inherit' }}>{words.eyebrow}</p> : <Eyebrow>{words.eyebrow}</Eyebrow>) : null}
             {words.heading ? <Heading level={level} size="display">{words.heading}</Heading> : null}

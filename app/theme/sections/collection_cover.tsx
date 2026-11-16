@@ -3,7 +3,7 @@ import { Breadcrumbs, Container, Heading, Image, sectionColours } from 'ui-kit';
 
 // A category's opening, set like a magazine's section cover: its own photo across the page with its trail (Home › its
 // parent › it), name and description over a shade, and its subcategories as links under the photo. Without a photo, the
-// same words centred on the page. All from the store's category (on a category page, the page's own); without a
+// same words centered on the page. All from the store's category (on a category page, the page's own); without a
 // category, the heading and text set here; nothing without either.
 export const schema = {
   label: 'Collection cover',
@@ -14,7 +14,7 @@ export const schema = {
     { id: 'height', type: 'select', label: 'Photo height', options: ['medium', 'short', 'tall'], default: 'medium' },
     { id: 'shade', type: 'select', label: 'Shade over the photo', options: ['medium', 'light', 'strong'], default: 'medium' },
     { id: 'show_children', type: 'select', label: 'Subcategories', options: ['show', 'hide'], default: 'show' },
-    { id: 'text_colour', type: 'color', label: 'Text colour over the photo' },
+    { id: 'text_colour', type: 'color', label: 'Text color over the photo' },
   ],
 } as const;
 

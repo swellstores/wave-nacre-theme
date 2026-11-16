@@ -1,7 +1,7 @@
 import type { PostData, SiteInfo, Translate } from 'ui-kit';
 import { Container, DateText, Heading, Image, RichText } from 'ui-kit';
 
-// A blog post set like a magazine story: its blog as a small line above a large centred title, the date and author,
+// A blog post set like a magazine story: its blog as a small line above a large centered title, the date and author,
 // the post's image wide, then the text at a reading measure (about 66 characters a line) with a drop cap on its first
 // paragraph, and its tags. All from the post (Content › Blogs in the dashboard). On the post's own address the title
 // is the page's heading (h1); another post shown here has an h2. Nothing without a post.

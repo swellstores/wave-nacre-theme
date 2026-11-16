@@ -14,8 +14,8 @@
       "fields": [
         { "id": "card_second_photo", "label": "Show the second photo on hover", "type": "toggle", "default": true,
           "description": "On every product card. With a mouse, pointing at a card shows the product's second photo." },
-        { "id": "card_swatches", "label": "Colour dots under the price", "type": "toggle", "default": true,
-          "description": "From the first product option that has colours. Products without colours show none." },
+        { "id": "card_swatches", "label": "Color dots under the price", "type": "toggle", "default": true,
+          "description": "From the first product option that has colors. Products without colors show none." },
         { "id": "card_labels", "label": "Sale and sold-out labels on the photo", "type": "toggle", "default": false,
           "description": "The price already shows a sale's two prices. This adds a label on the photo too." }
       ]
