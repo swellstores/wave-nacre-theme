@@ -82,7 +82,7 @@ export default function StackedGallery(p: Props) {
             column on a phone keeps that order; two columns put the photos one above the other on the left. */}
         <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 1.5fr) minmax(0, 1fr)', gridAutoFlow: 'dense', columnGap: 'clamp(32px, 5vw, 88px)', rowGap: 'var(--uk-space-3)', alignItems: 'start' }}>
           <div className="uk-media" style={{ gridColumn: '1 / 2', aspectRatio: first ? shapeOf(p.photo_shape, first) : '4 / 5' }}>
-            {first ? <Image image={first} sizes="(max-width: 900px) 100vw, 60vw" priority variantImage /> : <span style={{ display: 'inline-grid', color: 'var(--uk-color-text-subtle)' }}><Icon name="bag" size={72} /></span>}
+            {first ? <Image image={first} sizes="(max-width: 900px) calc(100vw - 48px), (max-width: 1200px) calc(64.5vw - 62px), 712px" priority variantImage /> : <span style={{ display: 'inline-grid', color: 'var(--uk-color-text-subtle)' }}><Icon name="bag" size={72} /></span>}
           </div>
           {/* min-height 0: without it Chrome sizes the empty second row for this cell's automatic minimum (about 200 px
               of space under a single photo); the rows still grow to fit taller details */}
@@ -170,7 +170,7 @@ export default function StackedGallery(p: Props) {
             <div className="ed-rest" style={{ gridColumn: '1 / 2', display: 'grid', gap: 'var(--uk-space-3)' }}>
               {rest.map((ph, i) => (
                 <div key={ph.url} className="uk-media" style={{ aspectRatio: shapeOf(p.photo_shape, ph) }}>
-                  <Image image={ph} alt={caption(ph, i)} sizes="(max-width: 900px) 100vw, 60vw" />
+                  <Image image={ph} alt={caption(ph, i)} sizes="(max-width: 900px) calc(100vw - 48px), (max-width: 1200px) calc(64.5vw - 62px), 712px" />
                 </div>
               ))}
             </div>

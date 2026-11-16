@@ -91,15 +91,15 @@ export default function Journal(p: Props) {
         {!items.length ? <p style={{ margin: 0, fontSize: 'var(--uk-text-md)', color: 'var(--uk-color-text-muted)' }}>{t('blog.empty')}</p> : null}
         {lead ? (
           <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 1.4fr) minmax(0, 1fr)', gap: 'clamp(32px, 5vw, 80px)', alignItems: 'start' }}>
-            <Story post={lead} level={level} lead by={by(lead)} locale={locale} sizes="(max-width: 900px) 100vw, 56vw" priority={own} />
+            <Story post={lead} level={level} lead by={by(lead)} locale={locale} sizes="(max-width: 900px) calc(100vw - 48px), 56vw" priority={own} />
             <div style={{ display: 'grid', gap: 'var(--uk-space-6)' }}>
-              {beside.map((x) => <Story key={x.id} post={x} level={level} lead={false} by={by(x)} locale={locale} sizes="(max-width: 900px) 100vw, 40vw" />)}
+              {beside.map((x) => <Story key={x.id} post={x} level={level} lead={false} by={by(x)} locale={locale} sizes="(max-width: 900px) calc(100vw - 48px), 40vw" />)}
             </div>
           </div>
         ) : null}
         {rest.length ? (
           <ul className="uk-grid uk-grid--3" style={{ rowGap: 'var(--uk-space-8)', margin: lead ? 'var(--uk-space-9) 0 0' : 0, padding: 0, listStyle: 'none' }}>
-            {rest.map((x) => <li key={x.id}><Story post={x} level={level} lead={false} by={by(x)} locale={locale} sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 33vw" /></li>)}
+            {rest.map((x) => <li key={x.id}><Story post={x} level={level} lead={false} by={by(x)} locale={locale} sizes="(max-width: 560px) calc(100vw - 48px), (max-width: 900px) calc(50vw - 36px), (max-width: 1200px) calc(33.33vw - 48px), 352px" /></li>)}
           </ul>
         ) : null}
         {own && list && list.pages > 1 && (list.prev_url || list.next_url) ? (

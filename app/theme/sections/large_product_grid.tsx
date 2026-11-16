@@ -90,7 +90,7 @@ export default function LargeProductGrid(p: Props) {
         labels={{ was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), sale: t('product.sale') }}
         level={p.heading ? 3 : 2}
         priority={main && i < (three ? 3 : 2)}
-        sizes={row ? '(max-width: 860px) 240px, 420px' : three ? '(max-width: 900px) 50vw, 440px' : '(max-width: 1360px) 50vw, 660px'}
+        sizes={row ? '(max-width: 860px) 240px, 420px' : three ? '(max-width: 900px) calc(50vw - 30px), 440px' : '(max-width: 900px) calc(50vw - 30px), (max-width: 1360px) calc(50vw - 68px), 660px'}
         swap={ts.card_second_photo !== false}
         badges={ts.card_labels === true}
         swatches={ts.card_swatches === false ? 0 : 5}
@@ -102,7 +102,7 @@ export default function LargeProductGrid(p: Props) {
   const tileAt = Math.min(items.length, Math.max(1, Number.parseInt(p.tile_position ?? '3', 10) || 3) - 1);
   const tileMedia = (
     <div className="uk-media" style={{ aspectRatio: '4 / 5', background: tilePhoto ? undefined : 'var(--uk-color-muted-bg)' }}>
-      {tilePhoto ? <Image image={tilePhoto} sizes={three ? '(max-width: 900px) 50vw, 440px' : '(max-width: 1360px) 50vw, 660px'} /> : null}
+      {tilePhoto ? <Image image={tilePhoto} sizes={three ? '(max-width: 900px) calc(50vw - 30px), 440px' : '(max-width: 900px) calc(50vw - 30px), (max-width: 1360px) calc(50vw - 68px), 660px'} /> : null}
       {tilePhoto ? <span aria-hidden="true" style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(20, 18, 15, .55), rgba(20, 18, 15, 0) 60%)' }} /> : null}
       <TileWords eyebrow={p.tile_eyebrow} heading={p.tile_heading} link={p.tile_href ? p.tile_link_label : undefined} photo={!!tilePhoto} />
     </div>
