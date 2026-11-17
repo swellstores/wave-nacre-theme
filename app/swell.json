@@ -2,7 +2,7 @@
   "id": "nacre",
   "name": "Nacre",
   "type": "theme",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "An editorial theme for fashion and jewelry brands",
   "support_email": "support@swell.is",
   "documentation_url": "https://developers.swell.is/app-guides/wave",
@@ -35,7 +35,7 @@
         "some"
       ],
       "best_for": "Fashion and jewelry brands with strong photography and stories",
-      "demo_url": "https://liseron-demo--u59gcybc.swell.store/__demo"
+      "demo_url": "https://liseron-demo--u59gcybc--preview.swell.store/__demo"
     }
   }
 }
