@@ -3242,26 +3242,87 @@
    ],
    "sections": {
     "product": {
-     "size_guide": "size-guide",
-     "promises": [
+     "_blocks": [
       {
-       "text": "Complimentary shipping over $250"
+       "id": "product_name",
+       "type": "product_name",
+       "props": {}
       },
       {
-       "text": "Returns within 30 days"
+       "id": "product_price",
+       "type": "product_price",
+       "props": {}
       },
       {
-       "text": "Lifetime repairs on jewelry"
-      }
-     ],
-     "notes": [
-      {
-       "title": "Delivery and returns",
-       "body": "Clothing ships within two business days and jewelry within three, insured and wrapped by hand. Complimentary on US orders over $250; Canada and the UK from $25, duties included. Return unworn pieces within 30 days."
+       "id": "variant_picker",
+       "type": "variant_picker",
+       "props": {}
       },
       {
-       "title": "Repairs for life",
-       "body": "We repair every piece of Liseron jewelry for as long as we exist, and mend our coats and tailoring at cost."
+       "id": "purchase_choice",
+       "type": "purchase_choice",
+       "props": {}
+      },
+      {
+       "id": "quantity_box",
+       "type": "quantity_box",
+       "props": {}
+      },
+      {
+       "id": "add_to_cart",
+       "type": "add_to_cart",
+       "props": {}
+      },
+      {
+       "id": "service_line",
+       "type": "service_line",
+       "props": {
+        "promises": [
+         {
+          "text": "Complimentary shipping over $250"
+         },
+         {
+          "text": "Returns within 30 days"
+         },
+         {
+          "text": "Lifetime repairs on jewelry"
+         }
+        ],
+        "size_guide": "size-guide"
+       }
+      },
+      {
+       "id": "product_description",
+       "type": "product_description",
+       "props": {}
+      },
+      {
+       "id": "bundle_contents",
+       "type": "bundle_contents",
+       "props": {}
+      },
+      {
+       "id": "details_fold",
+       "type": "details_fold",
+       "props": {}
+      },
+      {
+       "id": "collapsible_row",
+       "type": "collapsible_row",
+       "props": {
+        "title": "Delivery and returns",
+        "text": "Clothing ships within two business days and jewelry within three, insured and wrapped by hand. Complimentary on US orders over $250; Canada and the UK from $25, duties included. Return unworn pieces within 30 days.",
+        "open": "closed"
+       }
+      },
+      {
+       "id": "collapsible_row_2",
+       "type": "collapsible_row",
+       "props": {
+        "title": "Repairs for life",
+        "text": "We repair every piece of Liseron jewelry for as long as we exist, and mend our coats and tailoring at cost.",
+        "open": "closed"
+       }
       }
      ]
     },
@@ -3299,29 +3360,89 @@
    ],
    "sections": {
     "product": {
-     "size_guide": "size-guide",
-     "promises": [
+     "_blocks": [
       {
-       "text": "Complimentary shipping over $250"
+       "id": "product_name",
+       "type": "product_name",
+       "props": {}
       },
       {
-       "text": "Returns within 30 days"
+       "id": "product_price",
+       "type": "product_price",
+       "props": {}
       },
       {
-       "text": "Lifetime repairs on jewelry"
+       "id": "variant_picker",
+       "type": "variant_picker",
+       "props": {}
+      },
+      {
+       "id": "purchase_choice",
+       "type": "purchase_choice",
+       "props": {}
+      },
+      {
+       "id": "quantity_box",
+       "type": "quantity_box",
+       "props": {}
+      },
+      {
+       "id": "add_to_cart",
+       "type": "add_to_cart",
+       "props": {}
+      },
+      {
+       "id": "service_line",
+       "type": "service_line",
+       "props": {
+        "promises": [
+         {
+          "text": "Complimentary shipping over $250"
+         },
+         {
+          "text": "Returns within 30 days"
+         },
+         {
+          "text": "Lifetime repairs on jewelry"
+         }
+        ],
+        "size_guide": "size-guide"
+       }
+      },
+      {
+       "id": "bundle_contents",
+       "type": "bundle_contents",
+       "props": {}
+      },
+      {
+       "id": "description_fold",
+       "type": "description_fold",
+       "props": {}
+      },
+      {
+       "id": "details_fold",
+       "type": "details_fold",
+       "props": {}
+      },
+      {
+       "id": "collapsible_row",
+       "type": "collapsible_row",
+       "props": {
+        "title": "Delivery and returns",
+        "text": "Clothing ships within two business days and jewelry within three, insured and wrapped by hand. Complimentary on US orders over $250; Canada and the UK from $25, duties included. Return unworn pieces within 30 days.",
+        "open": "closed"
+       }
+      },
+      {
+       "id": "collapsible_row_2",
+       "type": "collapsible_row",
+       "props": {
+        "title": "Repairs for life",
+        "text": "We repair every piece of Liseron jewelry for as long as we exist, and mend our coats and tailoring at cost.",
+        "open": "closed"
+       }
       }
-     ],
-     "notes": [
-      {
-       "title": "Delivery and returns",
-       "body": "Clothing ships within two business days and jewelry within three, insured and wrapped by hand. Complimentary on US orders over $250; Canada and the UK from $25, duties included. Return unworn pieces within 30 days."
-      },
-      {
-       "title": "Repairs for life",
-       "body": "We repair every piece of Liseron jewelry for as long as we exist, and mend our coats and tailoring at cost."
-      }
-     ],
-     "description": "accordion"
+     ]
     },
     "story": {
      "eyebrow": "How it is made",

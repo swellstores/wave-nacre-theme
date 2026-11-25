@@ -1,38 +1,54 @@
 import type { ReactElement } from 'react';
-import type { ImageData, PageData, ProductData, SiteInfo, Translate } from 'ui-kit';
-import { Breadcrumbs, Container, Heading, Icon, Image, ProductForm, RichText } from 'ui-kit';
+import type { ImageData, ProductData, SiteInfo, Translate } from 'ui-kit';
+import { Container, Icon, Image, pricesHiddenFor, ProductInfo } from 'ui-kit';
 
 // The product page for a brand that sells on its photos: every photo of the product full width, one above the other,
-// with the details held beside them while they scroll (name, price, options, purchase options, add to cart, the
-// description, and accordions for the attributes and the merchant's own care and delivery notes). On a phone: the first
-// photo, then the details, then the other photos. Everything about the product comes from the store; the notes are
-// the merchant's, the same on every product, as are the size guide (a content page) and the service line under the
-// button. The quantity box is the theme's own setting (site.theme_settings.quantity_box). Nothing without a product.
+// with a column of blocks held beside them while they scroll, which the merchant orders, hides and adds to (2026-11-25,
+// ui-kit ProductInfo: the price, options, purchase options, quantity and buy buttons share one product form wherever
+// they sit; the buy buttons can be hidden, never removed). By default: the name, price, options, purchase options,
+// quantity (the theme's own setting, site.theme_settings.quantity_box) and add to cart, the service line and size guide
+// (a content page), the description, a bundle's items and a fold for the attributes; folds for the description and the
+// merchant's own care and delivery notes (collapsible rows) can join them. On a phone: the first photo, then the
+// column, then the other photos. Everything about the product comes from the store; the notes, service line and size
+// guide are the merchant's, the same on every product. The retired fields are what blocks hold now; templates that
+// still hold them save and render, and they are not shown. Nothing but the blocks without a product.
 export const schema = {
   label: 'Stacked gallery',
   fields: [
     { id: 'product', type: 'product', label: 'Product', default: 'current' },
     { id: 'photo_shape', type: 'select', label: 'Photo shape', options: ['portrait', 'tall', 'natural'], default: 'portrait' },
-    { id: 'size_guide', type: 'content_page', label: 'Size guide (a content page, shown under the options)' },
+    { id: 'size_guide', type: 'content_page', label: 'Size guide', retired: true },
     {
-      id: 'promises', type: 'list', label: 'Service line under the button (delivery, returns, gift wrap)', max: 3,
+      id: 'promises', type: 'list', label: 'Service line under the button', max: 3, retired: true,
       item: [{ id: 'text', type: 'text', label: 'Text' }],
-      default: [],
     },
-    { id: 'description', type: 'select', label: 'Description', options: ['open', 'accordion'], default: 'open' },
-    { id: 'show_attributes', type: 'select', label: 'Product attributes', options: ['show', 'hide'], default: 'show' },
+    { id: 'description', type: 'select', label: 'Description', options: ['open', 'accordion'], retired: true },
+    { id: 'show_attributes', type: 'select', label: 'Product attributes', options: ['show', 'hide'], retired: true },
     {
-      id: 'notes', type: 'list', label: 'Notes shown on every product (care, delivery, returns)', max: 5,
+      id: 'notes', type: 'list', label: 'Notes shown on every product', max: 5, retired: true,
       item: [
         { id: 'title', type: 'text', label: 'Title' },
         { id: 'body', type: 'textarea', label: 'Text' },
       ],
-      default: [],
     },
   ],
-  blocks: { types: ['text'], max: 4 },
+  blocks: {
+    types: [
+      'product_name', 'product_price', 'variant_picker', 'purchase_choice', 'quantity_box', 'add_to_cart', 'product_stock', 'text', 'service_line', 'product_description',
+      'bundle_contents', 'description_fold', 'details_fold', 'collapsible_row', 'app_block',
+    ],
+    max: 30,
+    default: [
+      { type: 'product_name' }, { type: 'product_price' }, { type: 'variant_picker' }, { type: 'purchase_choice' }, { type: 'quantity_box' }, { type: 'add_to_cart' },
+      { type: 'service_line', props: { promises: [] } }, { type: 'product_description' }, { type: 'bundle_contents' }, { type: 'details_fold' },
+    ],
+    required: ['add_to_cart'],
+  },
 } as const;
 
+// The folds (the description's, the details' and collapsible rows) one after another are one ruled list: a fold right
+// after another one (past one empty block) drops its own top rule and the column's gap. Collapsible rows take the
+// folds' small text and chevron.
 export const styles = `
 @media (max-width: 900px) {
   & .ed-rest { display: flex !important; gap: var(--uk-space-3); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 calc(-1 * var(--uk-gutter)); padding: 0 var(--uk-gutter); }
@@ -42,15 +58,14 @@ export const styles = `
 & .ed-guide summary { list-style: none; }
 & .ed-guide summary::-webkit-details-marker { display: none; }
 & .ed-guide summary:hover { color: var(--uk-color-accent-text, var(--uk-color-accent)); }
+& .ed-folds { border-top: 1px solid var(--uk-color-line); }
+& .uk-product-info > :is(:is([data-block-type=description_fold],[data-block-type=details_fold]):not(:empty) + :is([data-block-type=details_fold],.uk-product-rows), :is([data-block-type=description_fold],[data-block-type=details_fold]):not(:empty) + [data-block]:empty + :is([data-block-type=details_fold],.uk-product-rows)) { margin-top: calc(-1 * var(--uk-space-5)); border-top: 0; }
+& .uk-product-info > :is(:is([data-block-type=description_fold],[data-block-type=details_fold]):not(:empty) + :is([data-block-type=details_fold],.uk-product-rows), :is([data-block-type=description_fold],[data-block-type=details_fold]):not(:empty) + [data-block]:empty + :is([data-block-type=details_fold],.uk-product-rows)) > .ed-folds { border-top: 0; }
+& .uk-product-rows .uk-disclosure > p { font-size: var(--uk-text-sm); }
+& .uk-product-rows .uk-disclosure > summary .uk-icon { width: 16px; height: 16px; }
 `;
 
-type Props = {
-  blocks?: ReactElement[]; // core text blocks, under the buy box
-  t: Translate;
-  product?: ProductData | null; site?: SiteInfo; photo_shape?: string; description?: string; show_attributes?: string;
-  size_guide?: PageData | null; promises?: { text?: string }[];
-  notes?: { title?: string; body?: string }[];
-};
+type Props = { blocks?: ReactElement[]; t: Translate; product?: ProductData | null; site?: SiteInfo; photo_shape?: string };
 
 const shapeOf = (shape: string | undefined, img: ImageData) =>
   (shape === 'tall' ? '2 / 3' : shape === 'natural' && img.width && img.height ? `${img.width} / ${img.height}` : '4 / 5');
@@ -58,22 +73,10 @@ const shapeOf = (shape: string | undefined, img: ImageData) =>
 export default function StackedGallery(p: Props) {
   const { t } = p;
   const item = p.product && typeof p.product === 'object' ? p.product : null;
-  if (!item) return <>{p.blocks}</>; // no product: the merchant's text blocks alone
+  if (!item) return <>{p.blocks}</>; // no product: the blocks alone
   const own = p.site?.page.kind === 'product' && item.url === p.site.page.path;
   const first = item.selected?.image ?? item.image;
   const rest = (Array.isArray(item.images) ? item.images : []).filter((x) => x && x.url && x.url !== first?.url);
-  const attributes = p.show_attributes === 'hide' ? [] : item.attributes.filter((a) => a.values.length);
-  const notes = (p.notes ?? []).filter((n) => n && (n.title || n.body));
-  const promises = (p.promises ?? []).map((x) => String(x?.text ?? '').trim()).filter((x) => x !== '');
-  // the size guide: a content page the merchant writes once (its title names the disclosure, its body is the chart)
-  const guide = p.size_guide && typeof p.size_guide === 'object' && Array.isArray(p.size_guide.content) && p.size_guide.content.length ? p.size_guide : null;
-  const rating = item.rating && t('product.rating') ? item.rating : null;
-  const accordion = p.description === 'accordion';
-  const labels = {
-    add: t('product.add_to_cart'), sold_out: t('product.sold_out'), unavailable: t('product.unavailable'), preorder: t('product.preorder'), backorder: t('product.backorder'),
-    was: t('product.was'), now: t('product.now'), quantity: p.site?.theme_settings?.quantity_box === false ? '' : t('common.quantity'), purchase: t('product.purchase_options'), one_time: t('product.one_time'),
-    subscribe: t('product.subscribe'), trial: t('product.trial'),
-  };
   const caption = (ph: ImageData, i: number) => (ph.alt && ph.alt !== item.name ? ph.alt : t('product.photo', { number: i + 2 }) || `${item.name} ${i + 2}`);
   return (
     <section style={{ padding: 'var(--uk-space-5) 0 var(--uk-section-sm)' }}>
@@ -87,84 +90,11 @@ export default function StackedGallery(p: Props) {
           {/* min-height 0: without it Chrome sizes the empty second row for this cell's automatic minimum (about 200 px
               of space under a single photo); the rows still grow to fit taller details */}
           <div style={{ gridColumn: '-2 / -1', gridRow: 'span 2', alignSelf: 'stretch', minHeight: 0 }}>
-            <div style={{ position: 'sticky', top: 'calc(var(--uk-header-sticky, 0px) + var(--uk-space-5))', display: 'grid', gap: 'var(--uk-space-5)', paddingTop: 'var(--uk-space-2)', paddingBottom: 'var(--uk-space-6)' }}>
-              <div>
-                <div style={{ marginBottom: 'var(--uk-space-4)', fontSize: 'var(--uk-text-xs)' }}>
-                  <Breadcrumbs items={[t('navigation.home') ? { name: t('navigation.home'), url: '/' } : null, item.category, { name: item.name, url: item.url }]} label={t('navigation.breadcrumb')} />
-                </div>
-                <Heading level={own ? 1 : 2} size="lg">{item.name}</Heading>
-                {rating ? (
-                  <p style={{ display: 'flex', alignItems: 'center', gap: 10, margin: 0, fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>
-                    <span aria-hidden="true" style={{ display: 'inline-flex', gap: 2, color: 'var(--uk-color-highlight)' }}>
-                      {Array.from({ length: Math.round(Math.min(5, Math.max(0, rating.average))) }, (_, i) => <Icon key={i} name="star" size={14} />)}
-                    </span>
-                    {t('product.rating', { average: String(Math.round(rating.average * 10) / 10), count: String(rating.count) })}
-                  </p>
-                ) : null}
-              </div>
-              <ProductForm product={item} labels={labels} primary={own} locale={p.site?.locale} />
-              {p.blocks}
-              {guide || promises.length ? (
-                <div style={{ display: 'grid', gap: 'var(--uk-space-3)', marginTop: 'calc(-1 * var(--uk-space-2))' }}>
-                  {promises.length ? (
-                    <p style={{ margin: 0, fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 'var(--uk-text-xs)', letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--uk-color-text-muted)' }}>
-                      {promises.map((x, i) => <span key={i}>{i ? <span aria-hidden="true">{'  ·  '}</span> : null}{x}</span>)}
-                    </p>
-                  ) : null}
-                  {guide ? (
-                    <details className="ed-guide">
-                      <summary style={{ display: 'inline-flex', alignItems: 'center', gap: 6, cursor: 'pointer', fontSize: 'var(--uk-text-sm)', textDecoration: 'underline', textUnderlineOffset: 4 }}>{guide.title}</summary>
-                      <div style={{ marginTop: 'var(--uk-space-3)', padding: 'var(--uk-space-4)', border: '1px solid var(--uk-color-line)', fontSize: 'var(--uk-text-sm)', overflowX: 'auto' }}><RichText value={guide.content} /></div>
-                    </details>
-                  ) : null}
-                </div>
-              ) : null}
-              {item.description.length && !accordion ? (
-                <div style={{ fontSize: 'var(--uk-text-md)', color: 'var(--uk-color-text-muted)' }}><RichText value={item.description} /></div>
-              ) : null}
-              {item.bundle.length && t('product.bundle') ? (
-                <div>
-                  <h2 style={{ margin: '0 0 var(--uk-space-2)', fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 'var(--uk-text-xs)', fontWeight: 500, letterSpacing: '.16em', textTransform: 'uppercase', color: 'var(--uk-color-heading)' }}>{t('product.bundle')}</h2>
-                  <ul style={{ display: 'grid', gap: 6, margin: 0, padding: 0, listStyle: 'none', fontSize: 'var(--uk-text-sm)' }}>
-                    {item.bundle.map((b, i) => (
-                      <li key={i}>
-                        {`${b.quantity} × `}
-                        {b.url ? <a href={b.url} style={{ color: 'inherit', textUnderlineOffset: 3 }}>{b.name}</a> : b.name}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ) : null}
-              {(accordion && item.description.length) || attributes.length || notes.length ? (
-                <div style={{ borderTop: '1px solid var(--uk-color-line)' }}>
-                  {accordion && item.description.length && t('material_care.description') ? (
-                    <details className="uk-disclosure" open>
-                      <summary>{t('material_care.description')}<Icon name="chevron" size={16} /></summary>
-                      <div style={{ fontSize: 'var(--uk-text-md)' }}><RichText value={item.description} /></div>
-                    </details>
-                  ) : null}
-                  {attributes.length && t('material_care.details') ? (
-                    <details className="uk-disclosure">
-                      <summary>{t('material_care.details')}<Icon name="chevron" size={16} /></summary>
-                      <dl style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 2fr) minmax(0, 3fr)', gap: 'var(--uk-space-2) var(--uk-space-4)', margin: 0, fontSize: 'var(--uk-text-sm)' }}>
-                        {attributes.map((a) => (
-                          <div key={a.id} style={{ display: 'contents' }}>
-                            <dt style={{ color: 'var(--uk-color-text-muted)' }}>{a.name}</dt>
-                            <dd style={{ margin: 0, color: 'var(--uk-color-ink)' }}>{a.values.join(', ')}</dd>
-                          </div>
-                        ))}
-                      </dl>
-                    </details>
-                  ) : null}
-                  {notes.map((n, i) => (
-                    <details key={i} className="uk-disclosure">
-                      <summary>{n.title}<Icon name="chevron" size={16} /></summary>
-                      {String(n.body ?? '').split(/\n\s*\n/).map((x) => x.trim()).filter((x) => x !== '').map((x, j) => <p key={j} style={{ fontSize: 'var(--uk-text-sm)' }}>{x}</p>)}
-                    </details>
-                  ))}
-                </div>
-              ) : null}
-            </div>
+            <ProductInfo
+              product={item} primary={own} locale={p.site?.locale} blocks={p.blocks}
+              pricesHidden={pricesHiddenFor(p.site, t('product.sign_in_prices'), { label: t('product.prices_pending'), href: p.site?.theme_settings?.apply_page })}
+              style={{ position: 'sticky', top: 'calc(var(--uk-header-sticky, 0px) + var(--uk-space-5))', gap: 'var(--uk-space-5)', paddingTop: 'var(--uk-space-2)', paddingBottom: 'var(--uk-space-6)' }}
+            />
           </div>
           {rest.length ? (
             <div className="ed-rest" style={{ gridColumn: '1 / 2', display: 'grid', gap: 'var(--uk-space-3)' }}>

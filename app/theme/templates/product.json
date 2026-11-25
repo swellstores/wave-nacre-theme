@@ -6,11 +6,62 @@
       "type": "stacked_gallery",
       "props": {
         "product": "current",
-        "photo_shape": "portrait",
-        "description": "open",
-        "show_attributes": "show",
-        "notes": []
-      }
+        "photo_shape": "portrait"
+      },
+      "blocks": [
+        {
+          "id": "product_name",
+          "type": "product_name",
+          "props": {}
+        },
+        {
+          "id": "product_price",
+          "type": "product_price",
+          "props": {}
+        },
+        {
+          "id": "variant_picker",
+          "type": "variant_picker",
+          "props": {}
+        },
+        {
+          "id": "purchase_choice",
+          "type": "purchase_choice",
+          "props": {}
+        },
+        {
+          "id": "quantity_box",
+          "type": "quantity_box",
+          "props": {}
+        },
+        {
+          "id": "add_to_cart",
+          "type": "add_to_cart",
+          "props": {}
+        },
+        {
+          "id": "service_line",
+          "type": "service_line",
+          "props": {
+            "promises": []
+          }
+        },
+        {
+          "id": "product_description",
+          "type": "product_description",
+          "props": {}
+        },
+        {
+          "id": "bundle_contents",
+          "type": "bundle_contents",
+          "props": {}
+        },
+        {
+          "id": "details_fold",
+          "type": "details_fold",
+          "props": {}
+        }
+      ]
     },
     {
       "id": "complete",
