@@ -1,5 +1,5 @@
 import type { ProductData, SiteInfo, Translate } from 'ui-kit';
-import { Container, Eyebrow, Heading, Icon, Image, ProductForm, sectionColours } from 'ui-kit';
+import { Container, Eyebrow, Heading, Icon, Image, ProductForm, sectionColours, Stars } from 'ui-kit';
 
 // One product, buyable where it stands: a large photo with up to three more as small links (the platform script shows
 // the one picked in the large photo), its name, price, options and add to cart, its summary and a link to its page.
@@ -67,6 +67,13 @@ export default function FeaturedProduct(p: Props) {
             <div>
               {p.eyebrow ? <Eyebrow>{p.eyebrow}</Eyebrow> : null}
               <Heading size="lg"><a href={item.url} style={{ color: 'inherit', textDecoration: 'none' }}>{item.name}</a></Heading>
+              {item.rating && item.rating.count > 0 ? (
+                <p className="uk-card-rating" style={{ margin: 'var(--uk-space-2) 0 0', fontSize: 'var(--uk-text-sm)' }}>
+                  <Stars average={item.rating.average} size={16} />
+                  <span aria-hidden="true">{`(${item.rating.count})`}</span>
+                  <span className="uk-visually-hidden">{t('product.rated', { average: item.rating.average, count: item.rating.count })}</span>
+                </p>
+              ) : null}
               {intro ? <p style={{ margin: 'var(--uk-space-3) 0 0', fontSize: 'var(--uk-text-md)', color: 'var(--uk-color-text-muted)' }}>{intro}</p> : null}
             </div>
             <ProductForm product={item} labels={labels} locale={p.site?.locale} />

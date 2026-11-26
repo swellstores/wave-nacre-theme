@@ -12,7 +12,7 @@ export default function DetailsFold({ t, section }: Props) {
   const attributes = item ? item.attributes.filter((a) => a.values.length) : [];
   if (!attributes.length || !t('material_care.details')) return null;
   return (
-    <div className="ed-folds">
+    <div>
       <details className="uk-disclosure">
         <summary>{t('material_care.details')}<Icon name="chevron" size={16} /></summary>
         <dl style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 2fr) minmax(0, 3fr)', gap: 'var(--uk-space-2) var(--uk-space-4)', margin: 0, fontSize: 'var(--uk-text-sm)' }}>

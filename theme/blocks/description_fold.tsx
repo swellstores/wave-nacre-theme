@@ -11,7 +11,7 @@ export default function DescriptionFold({ t, section }: Props) {
   const item = sectionProduct(section);
   if (!item?.description.length || !t('material_care.description')) return null;
   return (
-    <div className="ed-folds">
+    <div>
       <details className="uk-disclosure" open>
         <summary>{t('material_care.description')}<Icon name="chevron" size={16} /></summary>
         <div style={{ fontSize: 'var(--uk-text-md)' }}><RichText value={item.description} /></div>

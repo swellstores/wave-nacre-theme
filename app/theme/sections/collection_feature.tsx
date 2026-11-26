@@ -60,7 +60,7 @@ export default function CollectionFeature(p: Props) {
         <ul className={items.length >= 3 ? 'uk-grid uk-grid--3 uk-grid--products' : 'uk-grid uk-grid--2 uk-grid--products'} style={{ marginTop: 'var(--uk-space-5)', columnGap: 'var(--uk-space-5)' }}>
           {items.map((x) => (
             <li key={x.id}>
-              <ProductCard product={x} level={level} sizes="(max-width: 900px) 50vw, 16vw" swap={ts.card_second_photo !== false} badges={ts.card_labels === true} swatches={ts.card_swatches === false ? 0 : 4} labels={{ was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), sale: t('product.sale') }} />
+              <ProductCard product={x} level={level} sizes="(max-width: 900px) 50vw, 16vw" swap={ts.card_second_photo !== false} badges={ts.card_labels === true} swatches={ts.card_swatches === false ? 0 : 4} labels={{ was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), sale: t('product.sale'), rating: (average: number, count: number) => t('product.rated', { average, count }) }} />
             </li>
           ))}
         </ul>

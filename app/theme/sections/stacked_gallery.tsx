@@ -43,12 +43,18 @@ export const schema = {
       { type: 'service_line', props: { promises: [] } }, { type: 'product_description' }, { type: 'bundle_contents' }, { type: 'details_fold' },
     ],
     required: ['add_to_cart'],
+    migrate: [
+      { block: 'service_line', props: { promises: 'promises', size_guide: 'size_guide' } },
+      { block: 'product_description', when: { description: 'accordion' }, remove: true },
+      { add: 'description_fold', when: { description: 'accordion' }, after: 'bundle_contents' },
+      { block: 'details_fold', when: { show_attributes: 'hide' }, hide: true },
+      { add: 'collapsible_row', items: 'notes', props: { title: 'title', text: 'body' }, set: { open: 'closed' }, after: 'details_fold' },
+    ],
   },
 } as const;
 
-// The folds (the description's, the details' and collapsible rows) one after another are one ruled list: a fold right
-// after another one (past one empty block) drops its own top rule and the column's gap. Collapsible rows take the
-// folds' small text and chevron.
+// The folds (the description's, the details' and collapsible rows) one after another are one ruled list (ProductInfo
+// rows). Collapsible rows take the folds' small text and chevron.
 export const styles = `
 @media (max-width: 900px) {
   & .ed-rest { display: flex !important; gap: var(--uk-space-3); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 calc(-1 * var(--uk-gutter)); padding: 0 var(--uk-gutter); }
@@ -58,9 +64,6 @@ export const styles = `
 & .ed-guide summary { list-style: none; }
 & .ed-guide summary::-webkit-details-marker { display: none; }
 & .ed-guide summary:hover { color: var(--uk-color-accent-text, var(--uk-color-accent)); }
-& .ed-folds { border-top: 1px solid var(--uk-color-line); }
-& .uk-product-info > :is(:is([data-block-type=description_fold],[data-block-type=details_fold]):not(:empty) + :is([data-block-type=details_fold],.uk-product-rows), :is([data-block-type=description_fold],[data-block-type=details_fold]):not(:empty) + [data-block]:empty + :is([data-block-type=details_fold],.uk-product-rows)) { margin-top: calc(-1 * var(--uk-space-5)); border-top: 0; }
-& .uk-product-info > :is(:is([data-block-type=description_fold],[data-block-type=details_fold]):not(:empty) + :is([data-block-type=details_fold],.uk-product-rows), :is([data-block-type=description_fold],[data-block-type=details_fold]):not(:empty) + [data-block]:empty + :is([data-block-type=details_fold],.uk-product-rows)) > .ed-folds { border-top: 0; }
 & .uk-product-rows .uk-disclosure > p { font-size: var(--uk-text-sm); }
 & .uk-product-rows .uk-disclosure > summary .uk-icon { width: 16px; height: 16px; }
 `;
@@ -91,7 +94,7 @@ export default function StackedGallery(p: Props) {
               of space under a single photo); the rows still grow to fit taller details */}
           <div style={{ gridColumn: '-2 / -1', gridRow: 'span 2', alignSelf: 'stretch', minHeight: 0 }}>
             <ProductInfo
-              product={item} primary={own} locale={p.site?.locale} blocks={p.blocks}
+              product={item} primary={own} locale={p.site?.locale} blocks={p.blocks} rows={['description_fold', 'details_fold']}
               pricesHidden={pricesHiddenFor(p.site, t('product.sign_in_prices'), { label: t('product.prices_pending'), href: p.site?.theme_settings?.apply_page })}
               style={{ position: 'sticky', top: 'calc(var(--uk-header-sticky, 0px) + var(--uk-space-5))', gap: 'var(--uk-space-5)', paddingTop: 'var(--uk-space-2)', paddingBottom: 'var(--uk-space-6)' }}
             />

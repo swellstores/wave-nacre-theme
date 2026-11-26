@@ -1,7 +1,7 @@
 import { useId } from 'react';
 import type { ReactNode } from 'react';
 import type { ProductData, ProductList, Translate } from 'ui-kit';
-import { Container, Eyebrow, Heading, Image, Price, sectionColours } from 'ui-kit';
+import { Container, Eyebrow, Heading, Image, Price, sectionColours, Stars } from 'ui-kit';
 
 // A look: one large photo with numbered marks on it, and the products in it, numbered the same, beside it (under it on
 // a phone). Each mark is a plain link to its product's entry in the list, so it works without scripts and with a
@@ -65,7 +65,20 @@ function EntryName({ level, children }: { level: 2 | 3; children?: ReactNode }) 
     : <h3 style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-heading-sm)', fontWeight: 500, lineHeight: 1.2, color: 'var(--uk-color-heading)' }}>{children}</h3>;
 }
 
-function Entry({ product, n, id, level }: { product: ProductData; n: number; id: string; level: 2 | 3 }) {
+// A reviews app's rating (product.rating): the stars and the count, read out in the Store text's words; nothing without one.
+function CardStars({ p, t }: { p: ProductData; t: Translate }) {
+  const r = p.rating;
+  if (!r || !(r.count > 0)) return null;
+  return (
+    <p className="uk-card-rating">
+      <Stars average={r.average} />
+      <span aria-hidden="true">{`(${r.count})`}</span>
+      <span className="uk-visually-hidden">{t('product.rated', { average: r.average, count: r.count })}</span>
+    </p>
+  );
+}
+
+function Entry({ product, n, id, level, t }: { product: ProductData; n: number; id: string; level: 2 | 3; t: Translate }) {
   return (
     <li id={id} className="ed-entry" style={{ display: 'grid', gridTemplateColumns: '28px 84px minmax(0, 1fr)', gap: 'var(--uk-space-4)', alignItems: 'center', padding: 'var(--uk-space-4) 0', borderTop: '1px solid var(--uk-color-line)', scrollMarginTop: 'var(--uk-space-5)' }}>
       <span aria-hidden="true" style={{ fontFamily: 'var(--uk-font-heading)', fontStyle: 'italic', fontSize: 'var(--uk-heading-sm)', lineHeight: 1, color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}>{n}</span>
@@ -79,6 +92,7 @@ function Entry({ product, n, id, level }: { product: ProductData; n: number; id:
         <p style={{ margin: 'var(--uk-space-1) 0 0', fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>
           <Price price={product.price} compare={product.compare_at} />
         </p>
+        <CardStars p={product} t={t} />
       </div>
     </li>
   );
@@ -101,7 +115,7 @@ export default function Lookbook(p: Props) {
   ) : null;
   const list = (
     <ol style={{ margin: 0, padding: 0, listStyle: 'none', borderBottom: '1px solid var(--uk-color-line)' }}>
-      {items.map((x, i) => <Entry key={x.id} product={x} n={i + 1} id={`${anchor}-${i + 1}`} level={level} />)}
+      {items.map((x, i) => <Entry key={x.id} product={x} n={i + 1} id={`${anchor}-${i + 1}`} level={level} t={t} />)}
     </ol>
   );
   const photo = p.image ? (
@@ -144,6 +158,7 @@ export default function Lookbook(p: Props) {
                       <span style={{ fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-heading-sm)', color: 'var(--uk-color-heading)' }}>{x.name}</span>
                     </p>
                     <p style={{ margin: 'var(--uk-space-1) 0 0', fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}><Price price={x.price} compare={x.compare_at} /></p>
+                    <CardStars p={x} t={t} />
                   </a>
                 </li>
               ))}

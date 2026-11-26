@@ -87,7 +87,7 @@ export default function LargeProductGrid(p: Props) {
     <li key={x.id} style={{ position: row ? 'relative' : undefined, flex: row ? '0 0 clamp(240px, 28vw, 420px)' : undefined, scrollSnapAlign: row ? 'start' : undefined }}>
       <ProductCard
         product={x}
-        labels={{ was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), sale: t('product.sale') }}
+        labels={{ was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), sale: t('product.sale'), rating: (average: number, count: number) => t('product.rated', { average, count }) }}
         level={p.heading ? 3 : 2}
         priority={main && i < (three ? 3 : 2)}
         sizes={row ? '(max-width: 860px) 240px, 420px' : three ? '(max-width: 900px) calc(50vw - 30px), 440px' : '(max-width: 900px) calc(50vw - 30px), (max-width: 1360px) calc(50vw - 68px), 660px'}
