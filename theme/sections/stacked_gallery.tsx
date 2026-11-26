@@ -54,7 +54,7 @@ export const schema = {
 } as const;
 
 // The folds (the description's, the details' and collapsible rows) one after another are one ruled list (ProductInfo
-// rows). Collapsible rows take the folds' small text and chevron.
+// rows). Collapsible rows take the folds' small text and chevron. The Name block's stars are filled ones only.
 export const styles = `
 @media (max-width: 900px) {
   & .ed-rest { display: flex !important; gap: var(--uk-space-3); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 calc(-1 * var(--uk-gutter)); padding: 0 var(--uk-gutter); }
@@ -66,6 +66,9 @@ export const styles = `
 & .ed-guide summary:hover { color: var(--uk-color-accent-text, var(--uk-color-accent)); }
 & .uk-product-rows .uk-disclosure > p { font-size: var(--uk-text-sm); }
 & .uk-product-rows .uk-disclosure > summary .uk-icon { width: 16px; height: 16px; }
+& [data-block-type="product_name"] .uk-stars { gap: 2px; color: var(--uk-color-highlight); }
+& [data-block-type="product_name"] .uk-stars > svg { stroke: none; }
+& [data-block-type="product_name"] .uk-stars > svg[fill="none"] { display: none; }
 `;
 
 type Props = { blocks?: ReactElement[]; t: Translate; product?: ProductData | null; site?: SiteInfo; photo_shape?: string };

@@ -1,8 +1,9 @@
 import type { SectionContext, SiteInfo, Translate } from 'ui-kit';
-import { Breadcrumbs, Heading, Icon, sectionProduct } from 'ui-kit';
+import { Breadcrumbs, Heading, sectionProduct, Stars } from 'ui-kit';
 
 // The product's trail (Home › its category › it, small), its name (the page's h1 on its own page, else an h2) and its
-// rating from a reviews app. Nothing outside a product section.
+// rating from a reviews app (filled stars only, to the nearest half: the section's styles). Nothing outside a product
+// section.
 export const schema = { label: 'Name', icon: 'text', fields: [] } as const;
 
 type Props = { t: Translate; site?: SiteInfo; section?: SectionContext };
@@ -20,9 +21,7 @@ export default function ProductName({ t, site, section }: Props) {
       <Heading level={own ? 1 : 2} size="lg">{item.name}</Heading>
       {rating ? (
         <p style={{ display: 'flex', alignItems: 'center', gap: 10, margin: 0, fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>
-          <span aria-hidden="true" style={{ display: 'inline-flex', gap: 2, color: 'var(--uk-color-highlight)' }}>
-            {Array.from({ length: Math.round(Math.min(5, Math.max(0, rating.average))) }, (_, i) => <Icon key={i} name="star" size={14} />)}
-          </span>
+          <Stars average={rating.average} size={14} />
           {t('product.rating', { average: String(Math.round(rating.average * 10) / 10), count: String(rating.count) })}
         </p>
       ) : null}
