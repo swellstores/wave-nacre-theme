@@ -22,7 +22,6 @@ export const schema = {
 // the rating under the name: a size up from a card's
 export const styles = `
 & .uk-card-rating { margin: var(--uk-space-2) 0 0; font-size: var(--uk-text-sm); }
-& .uk-card-rating .uk-icon { width: 16px; height: 16px; }
 `;
 
 type Props = {
@@ -73,7 +72,7 @@ export default function FeaturedProduct(p: Props) {
             <div>
               {p.eyebrow ? <Eyebrow>{p.eyebrow}</Eyebrow> : null}
               <Heading size="lg"><a href={item.url} style={{ color: 'inherit', textDecoration: 'none' }}>{item.name}</a></Heading>
-              <CardRating rating={item.rating} label={(average, count) => t('product.rated', { average, count })} />
+              <CardRating size="md" rating={item.rating} label={(average, count) => t('product.rated', { average, count })} />
               {intro ? <p style={{ margin: 'var(--uk-space-3) 0 0', fontSize: 'var(--uk-text-md)', color: 'var(--uk-color-text-muted)' }}>{intro}</p> : null}
             </div>
             <ProductForm product={item} labels={labels} locale={p.site?.locale} />
