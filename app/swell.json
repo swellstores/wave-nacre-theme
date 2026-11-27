@@ -1,41 +1,41 @@
 {
-	"id": "nacre",
-	"name": "Nacre",
-	"type": "theme",
-	"version": "1.0.7",
-	"description": "An editorial theme for fashion and jewelry brands",
-	"support_email": "support@swell.is",
-	"documentation_url": "https://developers.swell.is/app-guides/wave",
-	"preview_src": "assets/preview.png",
-	"preview_mobile_src": "assets/preview-mobile.png",
-	"theme": {
-		"storefront": {
-			"app": "wave"
-		},
-		"listing": {
-			"industries": [
-				"fashion",
-				"jewelry"
-			],
-			"styles": [
-				"editorial",
-				"refined"
-			],
-			"features": [
-				"lookbook",
-				"shop_the_look",
-				"journal",
-				"video",
-				"size_guide",
-				"swatches",
-				"filters"
-			],
-			"catalog_sizes": [
-				"few",
-				"some"
-			],
-			"best_for": "Fashion and jewelry brands with strong photography and stories",
-			"demo_url": "https://liseron-demo--u59gcybc--preview.swell.store/__demo"
-		}
-	}
+  "id": "nacre",
+  "name": "Nacre",
+  "type": "theme",
+  "version": "1.0.7",
+  "description": "An editorial theme for fashion and jewelry brands",
+  "support_email": "support@swell.is",
+  "documentation_url": "https://developers.swell.is/app-guides/wave",
+  "preview_src": "assets/preview.png",
+  "preview_mobile_src": "assets/preview-mobile.png",
+  "theme": {
+    "storefront": {
+      "app": "wave"
+    },
+    "listing": {
+      "industries": [
+        "fashion",
+        "jewelry"
+      ],
+      "styles": [
+        "editorial",
+        "refined"
+      ],
+      "features": [
+        "lookbook",
+        "shop_the_look",
+        "journal",
+        "video",
+        "size_guide",
+        "swatches",
+        "filters"
+      ],
+      "catalog_sizes": [
+        "few",
+        "some"
+      ],
+      "best_for": "Fashion and jewelry brands with strong photography and stories",
+      "demo_url": "https://liseron-demo--u59gcybc--preview.swell.store/__demo"
+    }
+  }
 }
