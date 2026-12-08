@@ -1,0 +1,9 @@
+{
+  "name": "wave-nacre-theme",
+  "private": true,
+  "description": "Nacre, a free theme for Swell storefronts: editorial, for fashion and jewelry brands.",
+  "license": "MIT",
+  "devDependencies": {
+    "@swell/wave-theme-core": "1.3.0"
+  }
+}
