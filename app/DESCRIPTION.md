@@ -15,3 +15,5 @@ Nacre is a theme for fashion and jewelry brands that sell on photography and sto
 **Quick and readable.** Pages render on the server and the theme sends no script of its own. Only the first photo loads straight away, and every image keeps its space so nothing jumps. Every text color meets AA contrast, and keyboard users see a clear focus ring.
 
 **Good to know.** Nacre needs good photography; it is built around it. Sections that need your words or picks (the quote, featured product, lookbook, spreads, press and service row) stay hidden until you fill them, and lookbook marks are placed by hand. There is no photo zoom, quick view, sticky add-to-cart bar, wishlist or recently viewed list yet, product pages show photos rather than video, and filters list options as text rather than swatches. The centered header has a search button rather than a search box.
+
+**Free and open source.** Nacre costs nothing to install, customize or publish, and [its source is on GitHub](https://github.com/swellstores/wave-nacre-theme) under the MIT license.
