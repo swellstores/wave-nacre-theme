@@ -12,7 +12,7 @@ export const schema = {
         { id: 'icon', type: 'select', label: 'Icon', options: ['truck', 'return', 'gift', 'shield', 'sparkle', 'clock', 'pin', 'chat', 'leaf', 'none'], default: 'truck' },
         { id: 'title', type: 'text', label: 'Title' },
         { id: 'text', type: 'text', label: 'Text' },
-        { id: 'href', type: 'url', label: 'Link (optional)' },
+        { id: 'href', type: 'url', label: 'Link', help: 'Optional.' },
       ],
       default: [],
     },

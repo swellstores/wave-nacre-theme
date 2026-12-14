@@ -7,7 +7,7 @@ export const schema = {
   fields: [
     { id: 'quote', type: 'textarea', label: 'Quote' },
     { id: 'source', type: 'text', label: 'Who said it' },
-    { id: 'source_detail', type: 'text', label: 'Where (a publication, a place, a year)' },
+    { id: 'source_detail', type: 'text', label: 'Where', help: 'For example, a publication, a place or a year.' },
     { id: 'size', type: 'select', label: 'Size', options: ['large', 'medium'], default: 'large' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted', 'accent'], default: 'page' },
     { id: 'background_colour', type: 'color', label: 'Background color' },

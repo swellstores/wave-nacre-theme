@@ -8,11 +8,11 @@ export const schema = {
   icon: 'list',
   fields: [
     {
-      id: 'promises', type: 'list', label: 'Service line (delivery, returns, gift wrap)', max: 3,
+      id: 'promises', type: 'list', label: 'Service line', help: 'For example, delivery, returns or gift wrap.', max: 3,
       item: [{ id: 'text', type: 'text', label: 'Text' }],
       default: [],
     },
-    { id: 'size_guide', type: 'content_page', label: 'Size guide (a content page)' },
+    { id: 'size_guide', type: 'content_page', label: 'Size guide', help: 'Choose a content page.' },
   ],
 } as const;
 

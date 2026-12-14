@@ -15,12 +15,12 @@ export const schema = {
     { id: 'heading', type: 'text', label: 'Heading' },
     { id: 'text', type: 'textarea', label: 'Text' },
     { id: 'image', type: 'image', label: 'Photo of the look' },
-    { id: 'products', type: 'product_list', label: 'Products in the look (the first is mark 1)', max: 6 },
+    { id: 'products', type: 'product_list', label: 'Products in the look', help: 'The first product is mark 1.', max: 6 },
     {
-      id: 'spots', type: 'list', label: 'Marks on the photo (the first marks the first product)', max: 6,
+      id: 'spots', type: 'list', label: 'Marks on the photo', help: 'The first mark goes with the first product.', max: 6,
       item: [
-        { id: 'x', type: 'text', label: 'Across: % from the left (0 to 100)' },
-        { id: 'y', type: 'text', label: 'Down: % from the top (0 to 100)' },
+        { id: 'x', type: 'text', label: 'Across', help: 'Percent from the left edge, 0 to 100.' },
+        { id: 'y', type: 'text', label: 'Down', help: 'Percent from the top edge, 0 to 100.' },
       ],
       default: [{ x: '34', y: '30' }, { x: '62', y: '52' }, { x: '44', y: '78' }],
     },

@@ -11,9 +11,9 @@ export const schema = {
       id: 'items', type: 'list', label: 'Quotes', max: 4,
       item: [
         { id: 'quote', type: 'textarea', label: 'Quote' },
-        { id: 'source', type: 'text', label: 'Source (a publication or a person)' },
-        { id: 'logo', type: 'image', label: 'Source\'s logo (optional, shown in place of its name)' },
-        { id: 'href', type: 'url', label: 'Link to the article (optional)' },
+        { id: 'source', type: 'text', label: 'Source', help: 'A publication or a person.' },
+        { id: 'logo', type: 'image', label: 'Source\'s logo', help: 'Optional. Shown in place of its name.' },
+        { id: 'href', type: 'url', label: 'Link to the article', help: 'Optional.' },
       ],
       default: [],
     },

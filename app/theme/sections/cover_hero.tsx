@@ -13,18 +13,18 @@ export const schema = {
   label: 'Cover',
   fields: [
     { id: 'eyebrow', type: 'text', label: 'Eyebrow' },
-    { id: 'heading', type: 'text', label: 'Heading (empty: the store\'s name)' },
+    { id: 'heading', type: 'text', label: 'Heading', help: 'Leave empty to use the store\'s name.' },
     { id: 'text', type: 'textarea', label: 'Text' },
     { id: 'cta_label', type: 'text', label: 'Button label' },
     { id: 'cta_href', type: 'url', label: 'Button link', default: '/products' },
     { id: 'link_label', type: 'text', label: 'Second link label' },
     { id: 'link_href', type: 'url', label: 'Second link' },
-    { id: 'image', type: 'image', label: 'Photo (empty: the category\'s below)' },
+    { id: 'image', type: 'image', label: 'Photo', help: 'Leave empty to use the category\'s photo from below.' },
     { id: 'collection', type: 'collection_list', label: 'Category whose photo shows when none is set', max: 1, default: { from: 'top', limit: 1 } },
-    { id: 'video', type: 'url', label: 'Video (an MP4 uploaded to the store; the photo shows until it plays)' },
-    { id: 'autoplay', type: 'select', label: 'Play the video by itself (muted, looping)', options: ['no', 'yes'], default: 'no' },
+    { id: 'video', type: 'url', label: 'Video', help: 'An MP4 uploaded to the store. The photo shows until it plays.' },
+    { id: 'autoplay', type: 'select', label: 'Play the video by itself', help: 'The video is muted and loops.', options: ['no', 'yes'], default: 'no' },
     {
-      id: 'slides', type: 'list', label: 'More slides (shoppers swipe; they never move by themselves)', max: 4,
+      id: 'slides', type: 'list', label: 'More slides', help: 'Shoppers swipe between slides. They never move by themselves.', max: 4,
       item: [
         { id: 'image', type: 'image', label: 'Photo' },
         { id: 'eyebrow', type: 'text', label: 'Eyebrow' },

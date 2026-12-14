@@ -9,8 +9,8 @@ export const schema = {
   label: 'Collection cover',
   fields: [
     { id: 'collection', type: 'collection', label: 'Collection', default: 'current' },
-    { id: 'heading', type: 'text', label: 'Heading (when there is no collection)' },
-    { id: 'description', type: 'textarea', label: 'Description (when there is no collection)' },
+    { id: 'heading', type: 'text', label: 'Heading', help: 'Shown when the page has no collection.' },
+    { id: 'description', type: 'textarea', label: 'Description', help: 'Shown when the page has no collection.' },
     { id: 'height', type: 'select', label: 'Photo height', options: ['medium', 'short', 'tall'], default: 'medium' },
     { id: 'shade', type: 'select', label: 'Shade over the photo', options: ['medium', 'light', 'strong'], default: 'medium' },
     { id: 'show_children', type: 'select', label: 'Subcategories', options: ['show', 'hide'], default: 'show' },
