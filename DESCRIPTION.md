@@ -4,7 +4,7 @@ Nacre is a theme for fashion and jewelry brands that sell on photography and sto
 
 **Lookbooks and stories.** Put numbered marks on a photo and list the matching pieces beside it, each mark linking to its entry. Editorial spreads alternate photos and text with pull quotes, and can set a content page or blog post as a spread. A large quote, press quotes and a journal led by your newest post with a photo finish the story.
 
-**A product page for close looks.** Every photo runs full width, stacked, while the details stay beside them as shoppers scroll. Under the button, a service line carries delivery and returns, and a size guide from one of your content pages opens in place. The product's details fold away, as can care and delivery notes you add. "Complete the look" shows the product's up-sells and "You may also like" its category. Signature pieces can use a longer story layout.
+**A product page for close looks.** Every photo runs full width, stacked, while the details stay beside them as shoppers scroll. Under the button, a service line carries delivery and returns, and a size guide from one of your content pages opens in place. The product's details fold away, as can care and delivery notes you add. "Complete the look" shows the product's up-sells and "You may also like" its category. Signature pieces can use a longer story template.
 
 **Browsing that stays calm.** Category pages open on the category's own photo, with tall 2:3 cards, a second photo on hover and color dots from your options. Count and sort sit on a hairline bar with the filters folded away, and you can place an editorial tile among the products. A featured product can be bought from the home page.
 
