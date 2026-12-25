@@ -50,7 +50,7 @@ export default function ArticleBody({ t, post, site, drop_cap, image_shape }: Pr
       </Container>
       {item.image ? (
         <Container>
-          <div className="uk-media" style={{ aspectRatio: shape, maxHeight: '86vh', margin: 'var(--uk-space-7) 0 0' }}>
+          <div className="uk-media" style={{ aspectRatio: shape, maxHeight: '86vh', margin: 'var(--uk-space-7) auto 0' }}>
             <Image image={item.image} alt={item.image.alt === item.title ? '' : item.image.alt} sizes="(max-width: 1360px) 100vw, 1360px" priority={own} />
           </div>
         </Container>

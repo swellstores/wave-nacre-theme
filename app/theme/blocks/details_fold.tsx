@@ -19,7 +19,7 @@ export default function DetailsFold({ t, section }: Props) {
           {attributes.map((a) => (
             <div key={a.id} style={{ display: 'contents' }}>
               <dt style={{ color: 'var(--uk-color-text-muted)' }}>{a.name}</dt>
-              <dd style={{ margin: 0, color: 'var(--uk-color-ink)' }}>{a.values.join(', ')}</dd>
+              <dd style={{ margin: 0, color: 'var(--uk-color-ink)' }}><bdi>{a.values.join(', ')}</bdi></dd>
             </div>
           ))}
         </dl>

@@ -121,7 +121,7 @@ function Slide(s: SlideProps) {
             {counter ? (
               <p style={{ display: 'flex', alignItems: 'center', justifyContent: centred ? 'center' : undefined, gap: 'var(--uk-space-4)', margin: 'var(--uk-space-6) 0 0', fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 'var(--uk-text-xs)', letterSpacing: '.16em' }}>
                 <span aria-hidden="true">{`${two(counter.n)} / ${two(counter.total)}`}</span>
-                <a className="ed-next" href={counter.next} aria-label={counter.nextLabel} style={{ display: 'inline-grid', placeItems: 'center', width: 40, height: 40, border: '1px solid currentColor', color: 'inherit', textDecoration: 'none', fontSize: 18, lineHeight: 1 }}>→</a>
+                <a className="ed-next" href={counter.next} aria-label={counter.nextLabel} style={{ display: 'inline-grid', placeItems: 'center', width: 40, height: 40, border: '1px solid currentColor', color: 'inherit', textDecoration: 'none', fontSize: 18, lineHeight: 1 }}><span className="uk-flip">→</span></a>
               </p>
             ) : null}
           </div>

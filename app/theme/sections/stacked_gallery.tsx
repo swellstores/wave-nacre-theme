@@ -88,7 +88,7 @@ export default function StackedGallery(p: Props) {
     <section style={{ padding: 'var(--uk-space-5) 0 var(--uk-section-sm)' }}>
       <Container>
         {/* Three cells, placed densely: the first photo, the details (the last column, both rows), the other photos. One
-            column on a phone keeps that order; two columns put the photos one above the other on the left. */}
+            column on a phone keeps that order; two columns put the photos one above the other at the start. */}
         <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 1.5fr) minmax(0, 1fr)', gridAutoFlow: 'dense', columnGap: 'clamp(32px, 5vw, 88px)', rowGap: 'var(--uk-space-3)', alignItems: 'start' }}>
           <div className="uk-media" style={{ gridColumn: '1 / 2', aspectRatio: first ? shapeOf(p.photo_shape, first) : '4 / 5' }}>
             {first ? <Image image={first} sizes="(max-width: 900px) calc(100vw - 48px), (max-width: 1200px) calc(64.5vw - 62px), 712px" priority variantImage /> : <span style={{ display: 'inline-grid', color: 'var(--uk-color-text-subtle)' }}><Icon name="bag" size={72} /></span>}

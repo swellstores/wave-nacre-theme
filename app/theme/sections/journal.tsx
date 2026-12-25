@@ -1,7 +1,7 @@
 import { useId } from 'react';
 import type { ReactNode } from 'react';
 import type { PostData, PostList, SiteInfo, Translate } from 'ui-kit';
-import { Container, DateText, Eyebrow, Heading, Image, Pagination, sectionColours } from 'ui-kit';
+import { Container, DateText, Eyebrow, Heading, Icon, Image, Pagination, sectionColours } from 'ui-kit';
 
 // The store's blog posts as a magazine page: the newest with a photo as the lead story (a tall photo, a large title,
 // its summary), the next two beside it (all in a row when no post has a photo), and on a blog page every other post
@@ -46,12 +46,13 @@ function Meta({ post, locale, by }: { post: PostData; locale?: string; by: strin
 }
 
 // A story: its photo (decorative: the title names it), meta line, title and, for the lead, its summary.
-function Story({ post, level, lead, by, locale, sizes, priority = false }: { post: PostData; level: 2 | 3; lead: boolean; by: string; locale?: string; sizes: string; priority?: boolean }) {
+function Story({ post, level, lead, by, locale, sizes, priority = false, tile = false }: { post: PostData; level: 2 | 3; lead: boolean; by: string; locale?: string; sizes: string; priority?: boolean; tile?: boolean }) {
   return (
     <article style={{ display: 'grid', alignContent: 'start' }}>
-      {post.image ? (
+      {post.image || tile ? (
         <a href={post.url} tabIndex={-1} aria-hidden="true" className="uk-media" style={{ aspectRatio: lead ? '4 / 5' : '3 / 2' }}>
-          <Image image={post.image} alt="" sizes={sizes} priority={priority} />
+          {post.image ? <Image image={post.image} alt="" sizes={sizes} priority={priority} />
+            : <span className="uk-media-icon" style={{ display: 'inline-grid', color: 'var(--uk-color-text-subtle)' }}><Icon name="mountain" size={44} /></span>}
         </a>
       ) : null}
       <Meta post={post} locale={locale} by={by} />
@@ -99,7 +100,7 @@ export default function Journal(p: Props) {
         ) : null}
         {rest.length ? (
           <ul className="uk-grid uk-grid--3" style={{ rowGap: 'var(--uk-space-8)', margin: lead ? 'var(--uk-space-9) 0 0' : 0, padding: 0, listStyle: 'none' }}>
-            {rest.map((x) => <li key={x.id}><Story post={x} level={level} lead={false} by={by(x)} locale={locale} sizes="(max-width: 560px) calc(100vw - 48px), (max-width: 900px) calc(50vw - 36px), (max-width: 1200px) calc(33.33vw - 48px), 352px" /></li>)}
+            {rest.map((x) => <li key={x.id}><Story post={x} tile={rest.some((i) => i.image)} level={level} lead={false} by={by(x)} locale={locale} sizes="(max-width: 560px) calc(100vw - 48px), (max-width: 900px) calc(50vw - 36px), (max-width: 1200px) calc(33.33vw - 48px), 352px" /></li>)}
           </ul>
         ) : null}
         {own && list && list.pages > 1 && (list.prev_url || list.next_url) ? (

@@ -1,5 +1,5 @@
 import type { CollectionData, Translate } from 'ui-kit';
-import { Breadcrumbs, Container, Heading, Image, sectionColours } from 'ui-kit';
+import { Breadcrumbs, Container, Heading, Image, RichText, sectionColours } from 'ui-kit';
 
 // A category's opening, set like a magazine's section cover: its own photo across the page with its trail (Home › its
 // parent › it), name and description over a shade, and its subcategories as links under the photo. Without a photo, the
@@ -24,16 +24,20 @@ type Props = {
 };
 
 const heightOf = (h: string | undefined) => (h === 'short' ? 'clamp(260px, 38vh, 400px)' : h === 'tall' ? 'clamp(420px, 70vh, 760px)' : 'clamp(340px, 52vh, 560px)');
-const shadeOf = (s: string | undefined) => (s === 'light' ? 0.32 : s === 'strong' ? 0.66 : 0.5);
+const shadeOf = (s: string | undefined) => (s === 'light' ? 0.32 : s === 'strong' ? 0.66 : 0.56);
 
 export default function CollectionCover({ t, collection, heading, description, height, shade, show_children, text_colour }: Props) {
   const c = collection && typeof collection === 'object' ? collection : null;
   const title = c ? c.name : heading;
-  // the description's first two paragraphs as plain text (a long one is for the page's foot, not its cover)
-  const text = (c ? (Array.isArray(c.description) ? c.description.filter((b) => b && b.kind === 'p').map((b) => b.text).filter(Boolean) : []) : description ? [description] : []).slice(0, 2);
+  // its opening paragraphs on the cover; the rest of what the merchant wrote stands under it
+  const all = c && Array.isArray(c.description) ? c.description : [];
+  const stop = all.findIndex((b, i) => i === 2 || b.kind !== 'p');
+  const lead = stop < 0 ? all : all.slice(0, stop);
+  const opening = c ? lead : description ? [{ kind: 'p' as const, text: description }] : [];
+  const rest = all.slice(lead.length);
   const image = c?.image ?? null;
   const children = c && show_children !== 'hide' && Array.isArray(c.children) ? c.children : [];
-  if (!title && !text.length && !image) return null;
+  if (!title && !all.length && !image && (c || !description)) return null;
   const trail = c ? (
     <div style={{ marginBottom: 'var(--uk-space-4)', fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 'var(--uk-text-xs)', letterSpacing: '.12em', textTransform: 'uppercase' }}>
       <Breadcrumbs items={[t('navigation.home') ? { name: t('navigation.home'), url: '/' } : null, c.parent, { name: c.name, url: c.url }]} label={t('navigation.breadcrumb')} />
@@ -43,7 +47,7 @@ export default function CollectionCover({ t, collection, heading, description, h
     <div style={{ maxWidth: centred ? 720 : 640, margin: centred ? '0 auto' : undefined }}>
       {trail}
       {title ? <Heading level={1} size="xl">{title}</Heading> : null}
-      {text.map((x, i) => <p key={i} style={{ margin: 'var(--uk-space-3) 0 0', maxWidth: '52ch', marginLeft: centred ? 'auto' : undefined, marginRight: centred ? 'auto' : undefined, fontSize: 'var(--uk-text-lg)', lineHeight: 1.6, color: 'var(--uk-color-text-muted)' }}>{x}</p>)}
+      {opening.length ? <div className="cover-words" style={{ margin: 'var(--uk-space-3) 0 0', maxWidth: '52ch', marginLeft: centred ? 'auto' : undefined, marginRight: centred ? 'auto' : undefined, fontSize: 'var(--uk-text-lg)', lineHeight: 1.6, color: 'var(--uk-color-text-muted)' }}><RichText value={opening} /></div> : null}
     </div>
   );
   const chips = children.length ? (
@@ -55,11 +59,17 @@ export default function CollectionCover({ t, collection, heading, description, h
       </nav>
     </Container>
   ) : null;
+  const more = rest.length ? (
+    <Container align={image ? 'left' : 'center'}>
+      <div style={{ maxWidth: 720, margin: image ? 'var(--uk-space-6) 0 0' : 'var(--uk-space-6) auto 0', color: 'var(--uk-color-ink)' }}><RichText value={rest} /></div>
+    </Container>
+  ) : null;
   if (!image) {
     return (
       <section style={{ padding: 'var(--uk-section-sm) 0 var(--uk-space-5)' }}>
         <Container align="center">{words(true)}</Container>
         {chips}
+        {more}
       </section>
     );
   }
@@ -70,12 +80,13 @@ export default function CollectionCover({ t, collection, heading, description, h
         <div style={{ position: 'absolute', inset: 0 }}>
           <Image image={image} alt="" sizes="100vw" priority />
         </div>
-        <div aria-hidden="true" style={{ position: 'absolute', inset: 0, background: `linear-gradient(to top, rgba(20, 18, 15, ${s}) 0%, rgba(20, 18, 15, ${s * 0.4}) 50%, rgba(20, 18, 15, 0) 80%)` }} />
-        <div style={{ position: 'relative', width: '100%', padding: 'var(--uk-section-sm) 0 clamp(32px, 5vw, 64px)', ...sectionColours({ text_colour: text_colour || '#fbf7f2' }) }}>
+        {/* the shade is the words' own, as high as they are, and fades out above them: a long name or text never stands on the bare photo */}
+        <div style={{ position: 'relative', width: '100%', padding: '112px 0 clamp(32px, 5vw, 64px)', background: `linear-gradient(to top, rgba(20, 18, 15, ${s}) calc(100% - 112px), rgba(20, 18, 15, 0))`, ...sectionColours({ text_colour: text_colour || '#fbf7f2' }) }}>
           <Container>{words(false)}</Container>
         </div>
       </div>
       {chips}
+      {more}
     </section>
   );
 }

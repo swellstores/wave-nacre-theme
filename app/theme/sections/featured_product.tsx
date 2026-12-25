@@ -22,6 +22,7 @@ export const schema = {
 // the rating under the name: a size up from a card's
 export const styles = `
 & .uk-card-rating { margin: var(--uk-space-2) 0 0; font-size: var(--uk-text-sm); }
+& a[data-site-photo][aria-current="true"]::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 2px var(--uk-color-ink), inset 0 0 0 4px var(--uk-color-bg); }
 `;
 
 type Props = {

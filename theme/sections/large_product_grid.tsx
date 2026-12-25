@@ -148,7 +148,7 @@ export default function LargeProductGrid(p: Props) {
                 {chosen ? `${t('filter.button')} (${chosen})` : t('filter.button')}
                 <Icon name="sliders" size={18} />
               </summary>
-              <div style={{ maxWidth: 640 }}>{form}</div>
+              {form}
             </details>
             <ActiveFilters list={list} labels={{ remove: t('filter.remove') }} anchor={anchor} />
           </>

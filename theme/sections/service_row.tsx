@@ -23,6 +23,12 @@ export const schema = {
   ],
 } as const;
 
+// One under the other on a phone, the items have nothing beside them, so the lines between them go.
+export const styles = `
+& .service-item { border-inline-start: 1px solid var(--uk-color-line); }
+@media (max-width: 480px) { & .service-item { border-inline-start: 0; } }
+`;
+
 type Item = { icon?: string; title?: string; text?: string; href?: string };
 type Props = { items?: Item[]; tone?: string; background_colour?: string; text_colour?: string; accent_colour?: string };
 type IconName = 'truck' | 'return' | 'gift' | 'shield' | 'sparkle' | 'clock' | 'pin' | 'chat' | 'leaf';
@@ -44,7 +50,7 @@ export default function ServiceRow(p: Props) {
               </>
             );
             return (
-              <li key={i} style={{ padding: '0 clamp(16px, 3vw, 40px)', borderInlineStart: i ? '1px solid var(--uk-color-line)' : undefined, textAlign: 'center' }}>
+              <li key={i} className={i ? 'service-item' : undefined} style={{ padding: '0 clamp(16px, 3vw, 40px)', textAlign: 'center' }}>
                 {x.href ? <a href={x.href} style={{ display: 'block', color: 'inherit', textDecoration: 'none' }}>{body}</a> : body}
               </li>
             );
