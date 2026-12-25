@@ -47,7 +47,7 @@ export default function CollectionFeature(p: Props) {
   const alone = !photo && !items.length;
   const ts = p.site?.theme_settings ?? {};
   const words = (
-    <div style={{ display: 'grid', alignContent: 'center', gap: 'var(--uk-space-5)' }}>
+    <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', alignContent: 'center', gap: 'var(--uk-space-5)' }}>
       <div style={{ maxWidth: alone ? 640 : 520, margin: alone ? '0 auto' : undefined, textAlign: alone ? 'center' : undefined }}>
         {p.eyebrow ? <Eyebrow>{p.eyebrow}</Eyebrow> : null}
         {name ? <Heading size="xl">{name}</Heading> : null}
@@ -68,7 +68,7 @@ export default function CollectionFeature(p: Props) {
     </div>
   );
   return (
-    <section style={{ padding: 'var(--uk-section-md) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'break-word', padding: 'var(--uk-section-md) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         {photo ? (
           // the photo first in the page's order (a phone shows it first); wider, it takes its side (dense placement)
@@ -76,7 +76,7 @@ export default function CollectionFeature(p: Props) {
             <a href={c?.url ?? items[0]?.url} tabIndex={-1} aria-hidden="true" className="uk-media" style={{ gridColumn: right ? '-2 / -1' : '1 / 2', aspectRatio: '4 / 5', maxHeight: '92vh' }}>
               <Image image={photo} alt="" sizes="(max-width: 900px) 100vw, 52vw" />
             </a>
-            <div style={{ gridColumn: right ? '1 / 2' : '-2 / -1', display: 'grid' }}>{words}</div>
+            <div style={{ gridColumn: right ? '1 / 2' : '-2 / -1', display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)' }}>{words}</div>
           </div>
         ) : words}
       </Container>

@@ -35,6 +35,7 @@ export const schema = {
 } as const;
 
 export const styles = `
+@media (max-width: 560px) { & .ed-gap { display: none; } }
 & .ed-quiet > li > a .uk-price { transition: opacity .4s ease; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   & .ed-quiet > li > a .uk-price { opacity: 0; }
@@ -52,7 +53,7 @@ type Props = {
 // The editorial tile's words over its photo (light, on a shade), or on the muted ground without one.
 function TileWords({ eyebrow, heading, link, photo }: { eyebrow?: string; heading?: string; link?: string; photo: boolean }) {
   return (
-    <span style={{ position: 'absolute', left: 0, right: 0, bottom: 0, display: 'grid', gap: 'var(--uk-space-2)', padding: 'clamp(16px, 3vw, 32px)', textAlign: 'start', ...sectionColours(photo ? { text_colour: '#fbf7f2' } : {}) }}>
+    <span style={{ position: 'absolute', left: 0, right: 0, bottom: 0, display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 'var(--uk-space-2)', overflowWrap: 'anywhere', padding: 'clamp(16px, 3vw, 32px)', textAlign: 'start', ...sectionColours(photo ? { text_colour: '#fbf7f2' } : {}) }}>
       {eyebrow ? <span style={{ fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 'var(--uk-text-xs)', letterSpacing: '.16em', textTransform: 'uppercase' }}>{eyebrow}</span> : null}
       {heading ? <span style={{ fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(20px, 2.8vw, var(--uk-heading-md))', lineHeight: 1.1, color: 'var(--uk-color-heading)', textWrap: 'balance' }}>{heading}</span> : null}
       {link ? <span style={{ justifySelf: 'start', marginTop: 'var(--uk-space-2)', fontSize: 'var(--uk-text-sm)', fontWeight: 600, borderBottom: '1.5px solid currentColor' }}>{link}</span> : null}
@@ -97,7 +98,7 @@ export default function LargeProductGrid(p: Props) {
       />
     </li>
   ));
-  // the editorial tile: in a grid (not a row), on a list's first page, at the chosen place (its photo the cards' shape)
+  // the editorial tile (a link's tag without an address too: the theme's card shape is set on it): in a grid (not a row), on a list's first page, at the chosen place (its photo the cards' shape)
   const tilePhoto = p.tile_image ? { url: p.tile_image.url, alt: p.tile_image.alt ?? '', width: p.tile_image.width, height: p.tile_image.height } : null;
   const tileAt = Math.min(items.length, Math.max(1, Number.parseInt(p.tile_position ?? '3', 10) || 3) - 1);
   const tileMedia = (
@@ -109,12 +110,12 @@ export default function LargeProductGrid(p: Props) {
   );
   const tile = !row && items.length && (tilePhoto || p.tile_heading) && (!main || list.page <= 1) ? (
     <li key="editorial-tile" style={{ position: 'relative' }}>
-      {p.tile_href ? <a href={p.tile_href} style={{ display: 'block', color: 'inherit', textDecoration: 'none' }}>{tileMedia}</a> : <div>{tileMedia}</div>}
+      {p.tile_href ? <a href={p.tile_href} style={{ display: 'block', color: 'inherit', textDecoration: 'none' }}>{tileMedia}</a> : <a style={{ display: 'block', color: 'inherit' }}>{tileMedia}</a>}
     </li>
   ) : null;
   const nodes = tile ? [...cards.slice(0, tileAt), tile, ...cards.slice(tileAt)] : cards;
   return (
-    <section id={main ? anchor : undefined} style={{ padding: `${head ? 'var(--uk-section-md)' : 'var(--uk-space-6)'} 0 var(--uk-section-md)`, background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section id={main ? anchor : undefined} style={{ overflowWrap: 'break-word', padding: `${head ? 'var(--uk-section-md)' : 'var(--uk-space-6)'} 0 var(--uk-section-md)`, background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         {head ? (
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between', gap: '12px 24px', marginBottom: 'var(--uk-space-7)' }}>
@@ -126,9 +127,9 @@ export default function LargeProductGrid(p: Props) {
           </div>
         ) : null}
         {none ? <p style={{ margin: 0, fontSize: 'var(--uk-text-md)', color: 'var(--uk-color-text-muted)' }}>{t('collection.empty')}</p> : null}
-        {main && !none ? (
+        {main && !none && (countText || p.show_sort !== 'hide') ? (
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 16, padding: 'var(--uk-space-3) 0', borderTop: '1px solid var(--uk-color-line)', borderBottom: form ? undefined : '1px solid var(--uk-color-line)', fontSize: 'var(--uk-text-sm)' }}>
-            {countText ? <p style={{ margin: 0, fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 'var(--uk-text-xs)', letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--uk-color-text-muted)' }}>{countText}</p> : <span />}
+            {countText ? <p style={{ margin: 0, fontFamily: 'var(--uk-font-accent, var(--uk-font-body))', fontSize: 'var(--uk-text-xs)', letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--uk-color-text-muted)' }}>{countText}</p> : <span className="ed-gap" />}
             {p.show_sort !== 'hide' ? (
               <SortSelect
                 list={list}

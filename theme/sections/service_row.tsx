@@ -23,10 +23,23 @@ export const schema = {
   ],
 } as const;
 
-// One under the other on a phone, the items have nothing beside them, so the lines between them go.
+// Four stand two by two where four don't fit, and three one under the other, so none is left alone on a row. An item
+// first on its row (on a phone, every one) has nothing beside it, so its line goes.
 export const styles = `
+& .service-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
 & .service-item { border-inline-start: 1px solid var(--uk-color-line); }
-@media (max-width: 480px) { & .service-item { border-inline-start: 0; } }
+@media (max-width: 1000px) {
+  & .service-list--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  & .service-list--4 .service-item:nth-child(odd) { border-inline-start: 0; }
+}
+@media (max-width: 760px) {
+  & .service-list--3 { grid-template-columns: minmax(0, 1fr); }
+  & .service-list--3 .service-item { border-inline-start: 0; }
+}
+@media (max-width: 520px) {
+  & .service-list { grid-template-columns: minmax(0, 1fr); }
+  & .service-list .service-item { border-inline-start: 0; }
+}
 `;
 
 type Item = { icon?: string; title?: string; text?: string; href?: string };
@@ -38,9 +51,9 @@ export default function ServiceRow(p: Props) {
   const items = (p.items ?? []).filter((x) => x && (x.title || x.text));
   if (!items.length) return null;
   return (
-    <section style={{ padding: 'var(--uk-space-7) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, borderTop: '1px solid var(--uk-color-line)', borderBottom: '1px solid var(--uk-color-line)', ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'break-word', padding: 'var(--uk-space-7) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, borderTop: '1px solid var(--uk-color-line)', borderBottom: '1px solid var(--uk-color-line)', ...sectionColours(p) }}>
       <Container>
-        <ul style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))', gap: 'var(--uk-space-6) 0', margin: 0, padding: 0, listStyle: 'none' }}>
+        <ul className={`service-list service-list--${items.length}`} style={{ gap: 'var(--uk-space-6) 0', margin: 0, padding: 0, listStyle: 'none' }}>
           {items.map((x, i) => {
             const body = (
               <>

@@ -64,7 +64,7 @@ export default function FeaturedProduct(p: Props) {
     </div>
   );
   return (
-    <section style={{ padding: 'var(--uk-section-md) 0', background: p.tone === 'page' ? undefined : 'var(--uk-color-muted-bg)', ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'break-word', padding: 'var(--uk-section-md) 0', background: p.tone === 'page' ? undefined : 'var(--uk-color-muted-bg)', ...sectionColours(p) }}>
       <Container>
         {/* the photo first in the page's order (a phone shows it first); wider, it takes its side (dense placement) */}
         <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gridAutoFlow: 'dense', gap: 'clamp(32px, 6vw, 96px)', alignItems: 'center' }}>

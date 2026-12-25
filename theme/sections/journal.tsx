@@ -78,7 +78,7 @@ export default function Journal(p: Props) {
   const beside = lead ? others.slice(0, 2) : [];
   const rest = lead ? others.slice(2) : items;
   return (
-    <section id={anchor} style={{ padding: `${p.eyebrow || p.heading || p.link_label ? 'var(--uk-section-md)' : 'var(--uk-space-6)'} 0 var(--uk-section-md)`, background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section id={anchor} style={{ overflowWrap: 'break-word', padding: `${p.eyebrow || p.heading || p.link_label ? 'var(--uk-section-md)' : 'var(--uk-space-6)'} 0 var(--uk-section-md)`, background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         {p.eyebrow || p.heading || p.link_label ? (
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between', gap: '12px 24px', marginBottom: 'var(--uk-space-7)', paddingBottom: 'var(--uk-space-4)', borderBottom: '1px solid var(--uk-color-line)' }}>

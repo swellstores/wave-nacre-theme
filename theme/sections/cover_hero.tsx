@@ -44,6 +44,9 @@ export const schema = {
 } as const;
 
 export const styles = `
+& .ed-photo .uk-image { height: 100%; }
+& .ed-over { overflow-wrap: anywhere; }
+& .ed-over > .uk-container { min-width: 0; }
 & .ed-next { transition: background-color .3s ease, color .3s ease; }
 & .ed-next:hover, & .ed-next:focus-visible { background-color: var(--uk-color-on-accent); color: var(--uk-color-ink); }
 @media (prefers-reduced-motion: no-preference) {
@@ -85,7 +88,7 @@ function Slide(s: SlideProps) {
   const centred = placement !== 'bottom_left';
   const paragraphs = paragraphsOf(words.text);
   return (
-    <div style={{ position: 'relative', display: 'grid', minHeight, background: media ? 'var(--uk-color-tile)' : 'var(--uk-color-muted-bg)' }}>
+    <div style={{ position: 'relative', display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', minHeight, background: media ? 'var(--uk-color-tile)' : 'var(--uk-color-muted-bg)' }}>
       {media ? (
         <div aria-hidden={video && autoplay ? 'true' : undefined} style={{ position: 'absolute', inset: 0 }}>
           {/* the photo under an autoplaying video too, so it shows when the video can't play */}
@@ -102,9 +105,9 @@ function Slide(s: SlideProps) {
       {media && shade ? (
         <div aria-hidden="true" style={{ position: 'absolute', inset: 0, pointerEvents: 'none', background: placement === 'center' ? `rgba(20, 18, 15, ${shade * 0.8})` : `linear-gradient(to top, rgba(20, 18, 15, ${shade}) 0%, rgba(20, 18, 15, ${shade * 0.45}) 42%, rgba(20, 18, 15, 0) 72%)` }} />
       ) : null}
-      <div style={{ position: 'relative', display: 'flex', alignItems: placement === 'center' ? 'center' : 'flex-end', padding: 'var(--uk-section-md) 0 clamp(40px, 7vw, 96px)', pointerEvents: video && !autoplay ? 'none' : undefined, ...sectionColours(media ? { text_colour: text_colour || '#fbf7f2', accent_colour } : { accent_colour }) }}>
+      <div className="ed-over" style={{ position: 'relative', display: 'flex', alignItems: placement === 'center' ? 'center' : 'flex-end', padding: 'var(--uk-section-md) 0 clamp(40px, 7vw, 96px)', pointerEvents: video && !autoplay ? 'none' : undefined, ...sectionColours(media ? { text_colour: text_colour || '#fbf7f2', accent_colour } : { accent_colour }) }}>
         <Container align={centred ? 'center' : 'left'}>
-          <div className="ed-words" style={{ maxWidth: centred ? 820 : 680, margin: centred ? '0 auto' : undefined, pointerEvents: 'auto' }}>
+          <div className="ed-words" style={{ overflowWrap: 'anywhere', maxWidth: centred ? 820 : 680, margin: centred ? '0 auto' : undefined, pointerEvents: 'auto' }}>
             {/* over a photo the eyebrow takes the light text color (the theme's accent rarely reads on a photo), unless the
                 merchant set an accent */}
             {words.eyebrow ? (media && !accent_colour ? <p className="uk-eyebrow" style={{ color: 'inherit' }}>{words.eyebrow}</p> : <Eyebrow>{words.eyebrow}</Eyebrow>) : null}

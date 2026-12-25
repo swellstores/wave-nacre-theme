@@ -123,7 +123,7 @@ export default function Lookbook(p: Props) {
   ) : null;
   const muted = p.tone === 'muted';
   return (
-    <section style={{ padding: 'var(--uk-section-md) 0', background: muted ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'break-word', padding: 'var(--uk-section-md) 0', background: muted ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         {photo ? (
           // the photo comes first in the page's order, so a phone (one column) shows it before the list; on wider screens it

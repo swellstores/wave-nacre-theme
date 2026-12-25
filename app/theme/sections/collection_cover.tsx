@@ -18,6 +18,10 @@ export const schema = {
   ],
 } as const;
 
+export const styles = `
+& .cover-photo .uk-image { height: 100%; }
+`;
+
 type Props = {
   t: Translate;
   collection?: CollectionData | null; heading?: string; description?: string; height?: string; shade?: string; show_children?: string; text_colour?: string;
@@ -66,7 +70,7 @@ export default function CollectionCover({ t, collection, heading, description, h
   ) : null;
   if (!image) {
     return (
-      <section style={{ padding: 'var(--uk-section-sm) 0 var(--uk-space-5)' }}>
+      <section style={{ overflowWrap: 'break-word', padding: 'var(--uk-section-sm) 0 var(--uk-space-5)' }}>
         <Container align="center">{words(true)}</Container>
         {chips}
         {more}
@@ -75,9 +79,9 @@ export default function CollectionCover({ t, collection, heading, description, h
   }
   const s = shadeOf(shade);
   return (
-    <section style={{ padding: '0 0 var(--uk-space-5)' }}>
+    <section style={{ overflowWrap: 'break-word', padding: '0 0 var(--uk-space-5)' }}>
       <div style={{ position: 'relative', display: 'flex', alignItems: 'flex-end', minHeight: heightOf(height), overflow: 'hidden', background: 'var(--uk-color-tile)' }}>
-        <div style={{ position: 'absolute', inset: 0 }}>
+        <div className="cover-photo" style={{ position: 'absolute', inset: 0 }}>
           <Image image={image} alt="" sizes="100vw" priority />
         </div>
         {/* the shade is the words' own, as high as they are, and fades out above them: a long name or text never stands on the bare photo */}

@@ -27,11 +27,11 @@ export default function SingleQuote({ quote, source, source_detail, size = 'larg
   const accent = tone === 'accent';
   const background = accent ? 'var(--uk-color-accent-strong)' : tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined;
   return (
-    <section className={accent ? 'uk-tone--accent' : undefined} style={{ padding: 'var(--uk-section-md) 0', background, ...sectionColours(colours, accent ? 'accent' : 'page') }}>
+    <section className={accent ? 'uk-tone--accent' : undefined} style={{ overflowWrap: 'break-word', padding: 'var(--uk-section-md) 0', background, ...sectionColours(colours, accent ? 'accent' : 'page') }}>
       <Container width="narrow" align="center">
         <figure style={{ margin: 0 }}>
           <span aria-hidden="true" style={{ display: 'block', height: '.5em', fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(64px, 9vw, 112px)', lineHeight: 1, color: accent ? 'var(--uk-color-on-accent-muted)' : 'var(--uk-color-accent-text, var(--uk-color-accent))' }}>“</span>
-          <blockquote style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontStyle: 'italic', fontWeight: 400, fontSize: size === 'medium' ? 'var(--uk-heading-md)' : 'clamp(28px, 4.2vw, var(--uk-heading-lg))', lineHeight: 1.22, letterSpacing: '-.005em', color: accent ? 'var(--uk-color-on-accent)' : 'var(--uk-color-heading)', textWrap: 'balance' }}>
+          <blockquote style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontStyle: 'italic', fontWeight: 400, fontSize: size === 'medium' ? 'clamp(24px, 3vw, var(--uk-heading-md))' : 'clamp(28px, 4.2vw, var(--uk-heading-lg))', lineHeight: 1.22, letterSpacing: '-.005em', color: accent ? 'var(--uk-color-on-accent)' : 'var(--uk-color-heading)', textWrap: 'balance' }}>
             <p style={{ margin: 0 }}>{text}</p>
           </blockquote>
           {source || source_detail ? (

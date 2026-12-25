@@ -37,6 +37,11 @@ export const schema = {
   ],
 } as const;
 
+// A pair's words stand at the outer side of their column; one column (a tablet, a phone) starts every pair at the same edge.
+export const styles = `
+@media (min-width: 901px) { & .spread-end { justify-self: end; } }
+`;
+
 type Item = { image?: { url: string; alt?: string; width?: number; height?: number }; heading?: string; text?: string; quote?: string; link_label?: string; link_href?: string };
 type Props = {
   eyebrow?: string; heading?: string; source?: string; page?: PageData | null; post?: PostData | null; show_title?: string; items?: Item[];
@@ -118,7 +123,7 @@ export default function EditorialSpread(p: Props) {
   const pairLevel = p.heading || title ? 3 : 2;
   const muted = p.tone === 'muted';
   return (
-    <section style={{ padding: 'var(--uk-section-md) 0', background: muted ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'break-word', padding: 'var(--uk-section-md) 0', background: muted ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         {p.eyebrow || p.heading || title ? (
           <div style={{ maxWidth: 820, margin: '0 auto var(--uk-space-8)', textAlign: 'center' }}>
@@ -136,7 +141,7 @@ export default function EditorialSpread(p: Props) {
           {pairs.map((pair, i) => {
             const right = (i % 2 === 0) === (p.start === 'right');
             const words = pair.heading || pair.words.length || pair.link ? (
-              <div style={{ maxWidth: 520, justifySelf: right ? 'end' : 'start' }}>
+              <div className={right && pair.image ? 'spread-end' : undefined} style={{ maxWidth: 520 }}>
                 {pair.heading ? (pairLevel === 2 ? <Heading size="lg">{pair.heading}</Heading> : <Heading level={3} size="lg">{pair.heading}</Heading>) : null}
                 <WordsOf words={pair.words} />
                 {pair.link ? <p style={{ margin: 'var(--uk-space-5) 0 0' }}><a className="uk-link" href={pair.link.href}>{pair.link.label}</a></p> : null}
@@ -152,7 +157,7 @@ export default function EditorialSpread(p: Props) {
             return (
               <div key={i} className="uk-split" style={{ gridTemplateColumns: right ? 'minmax(0, 1fr) minmax(0, 1.25fr)' : 'minmax(0, 1.25fr) minmax(0, 1fr)', gridAutoFlow: 'dense', gap: 'clamp(32px, 7vw, 112px)', alignItems: 'center' }}>
                 <div style={{ gridColumn: right ? '-2 / -1' : '1 / 2' }}>{photo}</div>
-                {words ? <div style={{ gridColumn: right ? '1 / 2' : '-2 / -1', display: 'grid' }}>{words}</div> : null}
+                {words ? <div style={{ gridColumn: right ? '1 / 2' : '-2 / -1', display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)' }}>{words}</div> : null}
               </div>
             );
           })}
